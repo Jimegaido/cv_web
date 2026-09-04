@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jimena Gaido — Biotechnology | Microbiology & Molecular Biology</title>
+<meta name="description" content="Jimena Gaido — Biotecnóloga especializada en Microbiología y Biología Molecular. 4+ años de experiencia, GLP/GMP, PCR, RT-qPCR. Basada en Valencia, España.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg: #FDFCF8;
+  --bg-soft:#F5F0E6;
+  --celeste:#A8D8EA;
+  --celeste-light:#E6F3F8;
+  --celeste-mid:#7FBCD6;
+  --celeste-strong:#5AA9C8;
+  --verde:#B8E0D2;
+  --verde-light:#E0F0EA;
+  --verde-mid:#8BC8B0;
+  --verde-strong:#6B9080;
+  --arena:#F2E8D5;
+  --arena-mid:#E8D5B7;
+  --arena-strong:#D4B896;
+  --ink:#1B2830;
+  --ink-light:#4A5C6A;
+  --muted:#6B7C8D;
+  --line:#E6EDEE;
+  --white:#FFFFFF;
+  --radius-xl:28px;
+  --radius-lg:20px;
+  --radius-md:14px;
+  --shadow-soft:0 8px 32px rgba(27,40,48,0.06);
+  --shadow-card:0 4px 20px rgba(27,40,48,0.05);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth; scroll-padding-top:80px}
+body{
+  font-family:'DM Sans',system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+img{max-width:100%}
+/* NAV */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:50;
+  background:rgba(253,252,248,0.82);
+  backdrop-filter:blur(16px) saturate(180%);
+  -webkit-backdrop-filter:blur(16px) saturate(180%);
+  border-bottom:1px solid rgba(27,40,48,0.06);
+}
+.nav-inner{max-width:1120px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:-0.02em}
+.logo-mark{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--celeste) 0%, var(--verde) 100%);display:grid;place-items:center;font-size:13px;font-weight:700;color:var(--ink);letter-spacing:-0.05em}
+.logo-text{font-size:15px}
+.logo-text span{font-weight:400;color:var(--muted);font-size:13px}
+.nav-links{display:flex;align-items:center;gap:6px}
+.nav-links a{font-size:13.5px;font-weight:500;color:var(--muted);padding:8px 14px;border-radius:100px;transition:.2s}
+.nav-links a:hover{color:var(--ink);background:var(--bg-soft)}
+.nav-actions{display:flex;align-items:center;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-size:13.5px;font-weight:600;letter-spacing:-0.01em;padding:10px 18px;border-radius:100px;border:1px solid transparent;cursor:pointer;transition:.2s;white-space:nowrap}
+.btn-primary{background:var(--ink);color:white}
+.btn-primary:hover{background:#24333E;transform:translateY(-1px);box-shadow:0 8px 20px rgba(27,40,48,0.18)}
+.btn-ghost{background:white;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--ink);transform:translateY(-1px)}
+.btn-small{padding:8px 14px;font-size:13px}
+.hamburger{display:none;width:40px;height:40px;border-radius:10px;border:1px solid var(--line);background:white;place-items:center;cursor:pointer}
+/* HERO */
+.hero{max-width:1120px;margin:0 auto;padding:120px 24px 48px;display:grid;grid-template-columns:1.05fr 0.85fr;gap:40px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--verde-strong);background:var(--verde-light);padding:7px 12px;border-radius:100px}
+.eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--verde-mid);animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.5}}
+.hero h1{font-family:'Instrument Serif', Georgia, serif;font-size:56px;line-height:0.95;letter-spacing:-0.03em;font-weight:400;margin:18px 0 14px}
+.hero h1 em{font-style:italic;color:var(--verde-strong);font-weight:400}
+.hero h2{font-size:15.5px;font-weight:500;color:var(--ink-light);letter-spacing:-0.01em;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.hero h2 span.dot{width:4px;height:4px;border-radius:50%;background:var(--celeste-mid)}
+.hero-desc{margin:18px 0 0;font-size:16px;line-height:1.7;color:var(--ink-light);max-width:560px}
+.hero-desc strong{color:var(--ink);font-weight:600}
+.hero-meta{margin-top:22px;display:flex;flex-wrap:wrap;gap:10px}
+.meta-pill{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:500;color:var(--ink-light);background:white;border:1px solid var(--line);padding:7px 12px;border-radius:100px}
+.meta-pill svg{width:14px;height:14px;opacity:0.7}
+.hero-ctas{margin-top:26px;display:flex;flex-wrap:wrap;gap:12px}
+.hero-ctas .btn{padding:13px 22px;font-size:14px}
+.trust{margin-top:18px;display:flex;align-items:center;gap:10px;font-size:12.5px;color:var(--muted)}
+.trust-avatars{display:flex}
+.trust-avatars span{width:28px;height:28px;border-radius:50%;border:2px solid var(--bg);display:grid;place-items:center;font-size:10px;font-weight:700;color:white;margin-left:-8px}
+.trust-avatars span:first-child{margin-left:0;background:#6B9080}
+.trust-avatars span:nth-child(2){background:#7FBCD6}
+.trust-avatars span:nth-child(3){background:#D4B896}
+.hero-visual{position:relative;display:grid;place-items:center}
+.visual-card{position:relative;width:100%;max-width:420px;background:white;border-radius:var(--radius-xl);border:1px solid var(--line);padding:22px;box-shadow:var(--shadow-soft);overflow:hidden}
+.visual-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+.visual-dots{display:flex;gap:6px}
+.visual-dots i{width:10px;height:10px;border-radius:50%;display:block}
+.visual-dots i:nth-child(1){background:var(--celeste)}
+.visual-dots i:nth-child(2){background:var(--verde)}
+.visual-dots i:nth-child(3){background:var(--arena-mid)}
+.visual-label{font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--muted)}
+.avatar-wrap{position:relative;background:linear-gradient(135deg, var(--celeste-light) 0%, var(--verde-light) 55%, var(--arena) 100%);border-radius:20px;padding:18px;display:grid;place-items:center}
+.avatar-circle{width:140px;height:140px;border-radius:50%;background:white;border:4px solid white;box-shadow:0 8px 24px rgba(27,40,48,0.10);display:grid;place-items:center;font-family:'Instrument Serif',serif;font-size:42px;font-weight:400;letter-spacing:-0.04em;color:var(--ink)}
+.avatar-circle span{font-size:13px;font-family:'DM Sans',sans-serif;font-weight:600;color:var(--muted);letter-spacing:0.08em;display:block;margin-top:2px}
+.visual-stats{margin-top:18px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+.v-stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:12px;text-align:center}
+.v-stat strong{display:block;font-size:18px;letter-spacing:-0.03em;line-height:1}
+.v-stat span{font-size:11px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:var(--muted)}
+.visual-footer{margin-top:16px;display:flex;align-items:center;justify-content:space-between;font-size:12.5px;color:var(--muted);background:var(--bg);border:1px solid var(--line);padding:10px 14px;border-radius:12px}
+.blob{position:absolute;border-radius:50%;z-index:-1;opacity:0.65}
+.blob-1{width:220px;height:220px;background:var(--celeste);top:-30px;right:-30px;opacity:0.28}
+.blob-2{width:180px;height:180px;background:var(--verde);bottom:10px;left:-20px;opacity:0.32}
+.blob-3{width:120px;height:120px;background:var(--arena-mid);bottom:60px;right:20px;opacity:0.4}
+section{max-width:1120px;margin:0 auto;padding:48px 24px}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:28px;flex-wrap:wrap}
+.section-head h3{font-family:'Instrument Serif',serif;font-size:36px;letter-spacing:-0.03em;font-weight:400;line-height:1}
+.section-head h3 em{font-style:italic;color:var(--verde-strong)}
+.section-head p{max-width:460px;font-size:14.5px;color:var(--muted);line-height:1.6}
+.label{display:inline-flex;font-size:11px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--celeste-strong);margin-bottom:10px}
+.label.verde{color:var(--verde-strong)}
+.label.arena{color:#9C7E4A}
+.about-grid{display:grid;grid-template-columns:1.1fr 0.9fr;gap:28px;align-items:start}
+.about-card{background:white;border:1px solid var(--line);border-radius:var(--radius-lg);padding:28px;box-shadow:var(--shadow-card)}
+.about-card p{font-size:15px;line-height:1.75;color:var(--ink-light)}
+.about-card p + p{margin-top:14px}
+.stats-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.stat{background:white;border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:var(--shadow-card)}
+.stat:nth-child(3){grid-column:span 2;display:flex;align-items:center;gap:16px;text-align:left}
+.stat-icon{width:36px;height:36px;border-radius:10px;display:grid;place-items:center}
+.stat:nth-child(1) .stat-icon{background:var(--celeste-light);color:var(--celeste-strong)}
+.stat:nth-child(2) .stat-icon{background:var(--verde-light);color:var(--verde-strong)}
+.stat:nth-child(3) .stat-icon{background:var(--arena);color:#8A6B3A;flex-shrink:0;width:42px;height:42px}
+.stat strong{font-size:22px;letter-spacing:-0.03em}
+.stat span{font-size:12px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:var(--muted);display:block;margin-top:2px}
+.stat p{font-size:13px;color:var(--muted);margin-top:6px;line-height:1.5}
+.exp-wrap{position:relative}
+.timeline{position:relative;padding-left:28px}
+.timeline::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:linear-gradient(to bottom, var(--celeste), var(--verde), var(--arena-mid));border-radius:100px}
+.job{position:relative;background:white;border:1px solid var(--line);border-radius:var(--radius-lg);padding:24px 24px 22px;margin-bottom:18px;box-shadow:var(--shadow-card);transition:.2s}
+.job:hover{transform:translateY(-2px);box-shadow:0 12px 32px rgba(27,40,48,0.08);border-color:rgba(27,40,48,0.08)}
+.job::before{content:"";position:absolute;left:-32px;top:28px;width:14px;height:14px;border-radius:50%;border:3px solid white;box-shadow:0 0 0 2px var(--dot-color);background:var(--dot-color)}
+.job.celeste{--dot-color:var(--celeste-mid)}
+.job.verde{--dot-color:var(--verde-mid)}
+.job.arena{--dot-color:var(--arena-mid)}
+.job.verde2{--dot-color:#6B9080}
+.job-head{display:flex;align-items:start;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.job-title{font-size:16px;font-weight:700;letter-spacing:-0.02em}
+.job-company{font-size:13.5px;font-weight:500;color:var(--verde-strong);margin-top:2px}
+.job-meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.badge{font-size:11.5px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;padding:6px 10px;border-radius:100px;border:1px solid var(--line);background:var(--bg);color:var(--muted)}
+.badge.celeste{background:var(--celeste-light);border-color:transparent;color:#3A7A96}
+.badge.verde{background:var(--verde-light);border-color:transparent;color:#3E6B5A}
+.badge.arena{background:var(--arena);border-color:transparent;color:#7A5E2E}
+.job ul{margin:14px 0 0 18px;display:grid;gap:8px}
+.job li{font-size:14px;line-height:1.6;color:var(--ink-light)}
+.job li::marker{color:var(--muted)}
+.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.skill-card{background:white;border:1px solid var(--line);border-radius:var(--radius-lg);padding:22px;box-shadow:var(--shadow-card);transition:.2s}
+.skill-card:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(27,40,48,0.07)}
+.skill-icon{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;margin-bottom:14px}
+.skill-card:nth-child(1) .skill-icon{background:var(--celeste-light);color:#3A7A96}
+.skill-card:nth-child(2) .skill-icon{background:var(--verde-light);color:#3E6B5A}
+.skill-card:nth-child(3) .skill-icon{background:var(--arena);color:#7A5E2E}
+.skill-card:nth-child(4) .skill-icon{background:#EEF2FF;color:#5B6ABF}
+.skill-card:nth-child(5) .skill-icon{background:#FFF1E6;color:#9C6B4A}
+.skill-card:nth-child(6) .skill-icon{background:#E8F5E9;color:#4A7C59}
+.skill-card h4{font-size:14px;letter-spacing:-0.01em;margin-bottom:8px}
+.skill-card p,.skill-card li{font-size:13px;line-height:1.6;color:var(--muted)}
+.skill-card ul{list-style:none;display:grid;gap:6px}
+.skill-card li{display:flex;gap:8px;align-items:start}
+.skill-card li::before{content:"·";font-weight:700;color:var(--verde-mid);margin-top:-1px}
+.edu-grid{display:grid;grid-template-columns:1.15fr 0.85fr;gap:16px}
+.edu-card,.lang-card,.pub-card,.train-card{background:white;border:1px solid var(--line);border-radius:var(--radius-lg);padding:24px;box-shadow:var(--shadow-card)}
+.edu-card h4{font-size:16px;letter-spacing:-0.02em}
+.edu-card .where{font-size:13px;color:var(--verde-strong);font-weight:600;margin-top:4px}
+.edu-card .when{font-size:12.5px;color:var(--muted);margin-top:8px;display:inline-flex;align-items:center;gap:6px;background:var(--bg);border:1px solid var(--line);padding:6px 10px;border-radius:100px}
+.lang-list{display:grid;gap:12px;margin-top:14px}
+.lang-item{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.lang-item strong{font-size:14px}
+.lang-item span{font-size:12px;color:var(--muted)}
+.bar{height:6px;background:var(--line);border-radius:100px;overflow:hidden;flex:1;max-width:160px}
+.bar i{display:block;height:100%;border-radius:100px}
+.bar .es{background:var(--verde-mid);width:100%}
+.bar .it{background:var(--celeste-mid);width:85%}
+.bar .en{background:var(--arena-mid);width:70%}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.train-list{display:grid;gap:12px;margin-top:14px}
+.train-item{display:flex;gap:12px;align-items:start;padding:12px;background:var(--bg);border:1px solid var(--line);border-radius:12px}
+.train-icon{width:32px;height:32px;border-radius:8px;background:white;border:1px solid var(--line);display:grid;place-items:center;flex-shrink:0}
+.train-item strong{font-size:13.5px;display:block}
+.train-item span{font-size:12.5px;color:var(--muted)}
+.pub-card{border-left:4px solid var(--verde-mid)}
+.pub-card h4{font-size:14px}
+.pub-card p{font-size:13.5px;color:var(--muted);margin-top:6px;font-style:italic}
+.pub-card a{font-size:13px;font-weight:600;color:var(--verde-strong);display:inline-flex;gap:6px;align-items:center;margin-top:10px}
+.pub-card a:hover{text-decoration:underline}
+.contact{background:var(--ink);color:white;border-radius:var(--radius-xl);padding:32px;display:grid;grid-template-columns:1.05fr 0.95fr;gap:28px;align-items:center;overflow:hidden;position:relative}
+.contact::before{content:"";position:absolute;inset:0;background:radial-gradient(600px 300px at 10% 10%, rgba(168,216,234,0.18), transparent 60%), radial-gradient(500px 300px at 90% 90%, rgba(184,224,210,0.18), transparent 60%), radial-gradient(400px 300px at 50% 0%, rgba(242,232,213,0.12), transparent 60%);pointer-events:none}
+.contact h3{font-family:'Instrument Serif',serif;font-size:34px;letter-spacing:-0.02em;font-weight:400;position:relative}
+.contact h3 em{color:var(--celeste);font-style:italic}
+.contact p{color:rgba(255,255,255,0.72);font-size:14.5px;line-height:1.6;margin-top:10px;position:relative}
+.contact-cards{display:grid;gap:10px;margin-top:18px;position:relative}
+.c-card{display:flex;align-items:center;gap:14px;background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.10);backdrop-filter:blur(8px);padding:14px 16px;border-radius:14px}
+.c-card i{width:38px;height:38px;border-radius:10px;background:white;color:var(--ink);display:grid;place-items:center;flex-shrink:0}
+.c-card strong{font-size:13.5px;display:block}
+.c-card span{font-size:12.5px;color:rgba(255,255,255,0.7)}
+.contact-form{background:white;border-radius:18px;padding:20px;position:relative;color:var(--ink)}
+.contact-form h4{font-size:15px}
+.contact-form p{color:var(--muted);font-size:13px;margin-top:4px}
+.form-grid{display:grid;gap:12px;margin-top:16px}
+.input{width:100%;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg);font-family:inherit;font-size:14px;color:var(--ink);outline:none;transition:.2s}
+.input:focus{border-color:var(--celeste-mid);background:white;box-shadow:0 0 0 4px var(--celeste-light)}
+textarea.input{resize:vertical;min-height:96px}
+.form-actions{display:flex;gap:10px;margin-top:4px}
+.form-actions .btn{flex:1;justify-content:center;padding:12px}
+footer{max-width:1120px;margin:0 auto;padding:18px 24px 32px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);margin-top:24px}
+footer a{color:var(--ink);font-weight:600}
+footer a:hover{text-decoration:underline}
+.reveal{opacity:0;transform:translateY(14px);transition:0.6s cubic-bezier(0.16,1,0.3,1)}
+.reveal.in{opacity:1;transform:none}
+.mobile-menu{display:none;position:fixed;inset:62px 12px auto 12px;z-index:40;background:white;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow-soft);padding:12px}
+.mobile-menu.open{display:block}
+.mobile-menu a{display:block;padding:12px 14px;border-radius:10px;font-size:14px;font-weight:500;color:var(--ink-light)}
+.mobile-menu a:hover{background:var(--bg)}
+@media (max-width: 960px){
+  .hero{grid-template-columns:1fr;gap:28px;padding-top:96px}
+  .hero h1{font-size:44px}
+  .hero-visual{order:-1}
+  .visual-card{max-width:520px}
+  .about-grid{grid-template-columns:1fr}
+  .edu-grid{grid-template-columns:1fr}
+  .contact{grid-template-columns:1fr}
+  .skills-grid{grid-template-columns:1fr 1fr}
+  .nav-links{display:none}
+  .hamburger{display:grid}
+  .split{grid-template-columns:1fr}
+}
+@media (max-width: 640px){
+  .hero h1{font-size:38px}
+  .skills-grid{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:1fr}
+  .stat:nth-child(3){grid-column:span 1;flex-direction:column;align-items:start}
+  .nav-inner{padding:12px 16px}
+  section{padding:32px 16px}
+  .hero{padding:92px 16px 32px}
+  .contact{padding:22px}
+  .job{padding:18px}
+}
+/* ============ INTERACCIONES SUTILES (reducidas) ============ */
+.btn{transition:transform .25s, box-shadow .25s, background .25s, border-color .25s}
+.btn-primary:hover{transform:translateY(-1px);box-shadow:0 8px 18px rgba(27,40,48,0.18);background:#1E2F3A}
+.btn-ghost:hover{transform:translateY(-1px);border-color:var(--celeste-mid);background:var(--celeste-light)}
+.job{transition:transform .28s, box-shadow .28s, border-color .28s}
+.job:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(27,40,48,0.08);border-color:rgba(27,40,48,0.07)}
+.job:hover .job-title{color:var(--verde-strong)}
+.job-title{transition:color .2s}
+.skill-card{transition:transform .28s, box-shadow .28s, border-color .28s}
+.skill-card:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(27,40,48,0.08);border-color:rgba(27,40,48,0.07)}
+.skill-card:hover .skill-icon{transform:scale(1.08)}
+.skill-icon{transition:transform .28s}
+.c-card{transition:transform .25s, background .25s, border-color .25s}
+.c-card:hover{transform:translateX(3px);background:rgba(255,255,255,0.12);border-color:rgba(255,255,255,0.18)}
+@media (prefers-reduced-motion: reduce){
+  *, *::before, *::after{transition:none !important;animation:none !important}
+}
+@media print{
+  nav,.hero-ctas,.contact-form,.hamburger{display:none !important}
+  body{background:white}
+  section, .hero{padding:24px !important}
+  .visual-card,.about-card,.job,.skill-card,.edu-card,.lang-card{box-shadow:none !important;break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<nav>
+  <div class="nav-inner">
+    <a href="#" class="logo">
+      <span class="logo-mark">JG</span>
+      <span class="logo-text">Jimena Gaido <span>· Biotech</span></span>
+    </a>
+    <div class="nav-links">
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#experiencia">Experiencia</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#formacion">Formación</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+    <div class="nav-actions">
+      <span style="font-size:11px;font-weight:700;letter-spacing:0.08em;color:var(--muted);background:white;padding:6px 10px;border-radius:100px;border:1px solid var(--line)">ES</span>
+      <a href="https://www.linkedin.com/in/jimenagaido" target="_blank" rel="noopener" class="btn btn-ghost btn-small" id="btn-cv">LinkedIn</a>
+      <a href="#contacto" class="btn btn-primary btn-small">Hablemos</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#sobre-mi">Sobre mí</a>
+  <a href="#experiencia">Experiencia</a>
+  <a href="#habilidades">Habilidades</a>
+  <a href="#formacion">Formación</a>
+  <a href="#contacto">Contacto</a>
+</div>
+<header class="hero">
+  <div>
+    <span class="eyebrow">Disponible para oportunidades en Valencia · Nov 2026</span>
+    <h1>Biotecnología<br><em>microbiología</em><br>y biología molecular</h1>
+    <h2>Jimena Gaido <span class="dot"></span> Biotecnóloga <span class="dot"></span> Valencia, España</h2>
+    <p class="hero-desc">
+      Biotecnóloga con <strong>4+ años de experiencia en laboratorio</strong> en microbiología y biología molecular aplicada a investigación agrícola y biotecnológica. Especializada en cultivo microbiano, PCR / RT-qPCR y trabajo bajo normas <strong>GLP/GMP y ALCOA++</strong>. Organizada, detallista y orientada a resultados.
+    </p>
+    <div class="hero-meta">
+      <span class="meta-pill">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        Valencia, España
+      </span>
+      <span class="meta-pill">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M3 7 12 12 21 7"/><path d="M9 11h.01M15 11h.01"/></svg>
+        Ciudadana italiana · Carnet de conducir
+      </span>
+      <span class="meta-pill">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>
+        Español nativo · Italiano C1 · Inglés B2
+      </span>
+    </div>
+    <div class="hero-ctas">
+      <a href="#contacto" class="btn btn-primary">
+        Contactar
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+      </a>
+      <a href="#experiencia" class="btn btn-ghost">Ver experiencia</a>
+      <a href="mailto:gaidojimenad@gmail.com" class="btn btn-ghost" style="padding:12px">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 8.5V17a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8.5"/><path d="M22 7.5 13.5 13a3 3 0 0 1-3 0L2 7.5"/><path d="M2 7.5A2 2 0 0 1 4 5.5h16a2 2 0 0 1 2 2v0"/></svg>
+      </a>
+    </div>
+    <div class="trust">
+      <div class="trust-avatars"><span>JG</span><span>AG</span><span>MP</span></div>
+      <span>Colaboraciones con CONICET-UNL y partners externos</span>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+    <div class="visual-card">
+      <div class="visual-top">
+        <div class="visual-dots"><i></i><i></i><i></i></div>
+        <span class="visual-label">jimenagaido · portfolio</span>
+      </div>
+      <div class="avatar-wrap">
+        <div class="avatar-circle" style="font-size:19px;letter-spacing:-0.02em;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;line-height:1"><span style="white-space:nowrap;font-family:'Instrument Serif',serif;font-size:19px;font-weight:400;letter-spacing:-0.03em;line-height:1">JIMENA GAIDO</span><span style="font-size:11px;font-family:'DM Sans',sans-serif;font-weight:600;color:var(--muted);letter-spacing:0.08em;margin-top:5px;display:block">BIOTECNÓLOGA</span></div>
+      </div>
+      <div class="visual-stats">
+        <div class="v-stat"><strong>4+</strong><span>años lab</span></div>
+        <div class="v-stat"><strong>~40</strong><span>RT-qPCR / sem</span></div>
+        <div class="v-stat"><strong>1</strong><span>publicación</span></div>
+      </div>
+      <div class="visual-footer" style="justify-content:center">
+        <span style="font-weight:700;color:var(--ink)">2025 →</span>
+      </div>
+    </div>
+  </div>
+</header>
+<section id="sobre-mi" class="reveal">
+  <div class="section-head">
+    <div>
+      <div class="label">01 — perfil</div>
+      <h3>Sobre <em>mí</em></h3>
+    </div>
+    <p>Busco aplicar mi experiencia para impulsar innovación, calidad e investigación en microbioma en entornos GLP/GMP exigentes.</p>
+  </div>
+  <div class="about-grid">
+    <div class="about-card">
+      <p>
+        Soy <strong>Jimena Gaido, graduada en Biotecnología (UNL, Argentina)</strong> con más de 4 años de experiencia práctica en laboratorio. He trabajado en microbiología y biología molecular aplicada a investigación agrícola, con foco en biocontrol, extracción de ADN/ARN, PCR y RT-qPCR.
+      </p>
+      <p>
+        Mi trabajo se caracteriza por el rigor en <strong>integridad de datos (ALCOA++), preparación de medios y buffers según SOPs</strong>, mantenimiento y calibración de equipos, y redacción de informes técnicos. Me adapto bien tanto al trabajo autónomo como en equipo, con mentalidad proactiva y resolutiva.
+      </p>
+      <p style="margin-top:16px;display:flex;gap:8px;flex-wrap:wrap">
+        <span class="badge verde">GLP / GMP</span>
+        <span class="badge celeste">ALCOA++</span>
+        <span class="badge arena">SOPs e Informes</span>
+        <span class="badge">R · Excel</span>
+      </p>
+    </div>
+    <div class="stats-grid">
+      <div class="stat">
+        <div class="stat-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 3H5a2 2 0 0 0-2 2v4"/><path d="M15 3h4a2 2 0 0 1 2 2v4"/><path d="M9 21H5a2 2 0 0 1-2-2v-4"/><path d="M15 21h4a2 2 0 0 0 2-2v-4"/><path d="M12 8a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z"/><path d="M12 12h.01"/></svg></div>
+        <strong>~40</strong>
+        <span>RT-qPCR / semana</span>
+        <p>ensayos optimizados con alta reproducibilidad</p>
+      </div>
+      <div class="stat">
+        <div class="stat-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 12h8"/><path d="M8 8h8"/><path d="M8 16h6"/><path d="M5 20V6a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v14"/><path d="M19 20H6a1 1 0 0 1-1-1"/></svg></div>
+        <strong>40+</strong>
+        <span>extracciones / semana</span>
+        <p>ADN/ARN + NanoDrop</p>
+      </div>
+      <div class="stat">
+        <div class="stat-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 8a4 4 0 1 1-4 4 4 4 0 0 1 4-4Z"/><path d="M12 12v8"/><path d="M8 20h8"/><path d="M4 4h16a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1Z"/></svg></div>
+        <div>
+          <strong>Docencia y mentoring</strong>
+          <span>Co-supervisión de tesis de grado</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="experiencia" class="reveal">
+  <div class="section-head">
+    <div>
+      <div class="label verde">02 — trayectoria</div>
+      <h3>Experiencia <em>profesional</em></h3>
+    </div>
+    <p>De la microbiología ambiental al laboratorio molecular de alto rendimiento bajo estándares de calidad.</p>
+  </div>
+  <div class="exp-wrap">
+    <div class="timeline">
+      <article class="job arena">
+        <div class="job-head">
+          <div>
+            <div class="job-title">Consultora Independiente — Proyectos de IA</div>
+            <div class="job-company">Freelance · Basada en Italia</div>
+          </div>
+          <div class="job-meta">
+            <span class="badge arena">Ago 2024 — Dic 2025</span>
+            <span class="badge">Freelance</span>
+          </div>
+        </div>
+        <ul>
+          <li>Asesoría independiente en proyectos de IA aplicando formación en biología molecular: diseño de prompts y evaluación de respuestas sobre ingeniería genética para fine-tuning de modelos.</li>
+        </ul>
+      </article>
+      <article class="job verde">
+        <div class="job-head">
+          <div>
+            <div class="job-title">Investigadora Aplicada en Biotecnología — Becaria Doctoral</div>
+            <div class="job-company">Instituto de Ciencias Agropecuarias, CONICET-UNL, Argentina</div>
+          </div>
+          <div class="job-meta">
+            <span class="badge verde">Abr 2021 — Abr 2024</span>
+            <span class="badge">Contrato completo</span>
+          </div>
+        </div>
+        <ul>
+          <li>Ejecuté técnicas microbiológicas de rutina — siembra en placa, cultivo en caldo, conteo de colonias y mantenimiento de cepario — en condiciones de bioseguridad.</li>
+          <li>Optimicé y realicé ~40 ensayos RT-qPCR y ~20 extracciones ADN/ARN por semana para estudios de expresión génica, con resultados reproducibles y de alta calidad.</li>
+          <li>Preparé reactivos, buffers y medios de cultivo según SOPs para ensayos de biología molecular y fisiología vegetal.</li>
+          <li>Apoyé mantenimiento y verificación de equipos clave (termocicladores, cabinas de flujo laminar) — calibración, limpieza y chequeos funcionales — y gestión de inventario.</li>
+          <li>Analicé datos experimentales en R y Excel, manteniendo registros precisos y redactando informes técnicos para publicaciones científicas.</li>
+          <li>Co-supervisé un proyecto de tesis de grado, mentorizando al estudiante en protocolos moleculares y escritura científica.</li>
+        </ul>
+      </article>
+      <article class="job celeste">
+        <div class="job-head">
+          <div>
+            <div class="job-title">Investigadora Junior — Microbiología y Biocontrol</div>
+            <div class="job-company">Facultad de Ciencias Agrarias, UNL, Argentina</div>
+          </div>
+          <div class="job-meta">
+            <span class="badge celeste">Oct 2018 — Ene 2020</span>
+          </div>
+        </div>
+        <ul>
+          <li>Evalué actividad antimicrobiana de cepas Bacillus spp. mediante ensayos de confrontación in vitro frente a hongos fitopatógenos.</li>
+          <li>Gestioné mantenimiento de cultivos bacterianos, preparación de medios y estandarización de stocks.</li>
+          <li>Resolví problemas de contaminación cruzada mediante análisis de causa raíz y capacité al personal en técnicas asépticas.</li>
+          <li>Realicé screenings de eficacia biológica para partners externos para evaluar performance de candidatos microbianos.</li>
+        </ul>
+      </article>
+      <article class="job verde2">
+        <div class="job-head">
+          <div>
+            <div class="job-title">Técnica Microbiológica — Pasantía</div>
+            <div class="job-company">Facultad de Bioquímica y Ciencias Biológicas, UNL, Argentina</div>
+          </div>
+          <div class="job-meta">
+            <span class="badge">Oct 2017 — Oct 2018</span>
+          </div>
+        </div>
+        <ul>
+          <li>Recolecté e identifiqué microorganismos de interés biotecnológico en muestras complejas; realicé recuentos por CFU y NMP.</li>
+          <li>Preparé medios de cultivo, reactivos y material de laboratorio.</li>
+          <li>Mantuve documentación adecuada de actividades y cumplimiento de procedimientos de seguridad.</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+<section id="habilidades" class="reveal">
+  <div class="section-head">
+    <div>
+      <div class="label arena">03 — expertise</div>
+      <h3>Habilidades <em>técnicas</em></h3>
+    </div>
+    <p>Un perfil en T: profundidad en microbiología y biología molecular, con base sólida en calidad y operaciones.</p>
+  </div>
+  <div class="skills-grid">
+    <div class="skill-card">
+      <div class="skill-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M12 2v3"/><path d="M12 19v3"/><path d="M2 12h3"/><path d="M19 12h3"/><path d="M4.9 4.9 7 7"/><path d="M17 17l2.1 2.1"/><path d="M19.1 4.9 17 7"/><path d="M7 17 4.9 19.1"/></svg></div>
+      <h4>Microbiología</h4>
+      <ul>
+        <li>Cultivo en placa · CFU / NMP</li>
+        <li>Identificación y caracterización bacteriana</li>
+        <li>Monitoreo ambiental</li>
+      </ul>
+    </div>
+    <div class="skill-card">
+      <div class="skill-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 3H7a2 2 0 0 0-2 2v2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M9 21H7a2 2 0 0 1-2-2v-2"/><path d="M17 21h2a2 2 0 0 0 2-2v-2"/><path d="M12 12a3 3 0 0 0 0-6 3 3 0 0 0 0 6Z"/><path d="M12 12a3 3 0 0 0 0 6 3 3 0 0 0 0-6Z"/><path d="M12 12h.01"/></svg></div>
+      <h4>Biología Molecular</h4>
+      <ul>
+        <li>PCR · RT-qPCR</li>
+        <li>Extracción y purificación de ADN/ARN</li>
+        <li>NanoDrop · Transformación genética</li>
+      </ul>
+    </div>
+    <div class="skill-card">
+      <div class="skill-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="M9 12l2 2 4-4"/></svg></div>
+      <h4>Calidad y Compliance</h4>
+      <ul>
+        <li>GLP / GMP · ALCOA++</li>
+        <li>Redacción de SOPs e informes técnicos</li>
+        <li>Integridad de datos</li>
+      </ul>
+    </div>
+    <div class="skill-card">
+      <div class="skill-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H7a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6"/><path d="M9 15h6"/><path d="M9 19h6"/><path d="M9 11h1"/></svg></div>
+      <h4>Operaciones de Laboratorio</h4>
+      <ul>
+        <li>Mantenimiento y calibración de equipos</li>
+        <li>Gestión de muestras e inventario</li>
+      </ul>
+    </div>
+    <div class="skill-card">
+      <div class="skill-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 12h8"/><path d="M12 8v8"/><path d="M3 9h18"/><path d="M9 21V9"/></svg></div>
+      <h4>Software</h4>
+      <ul>
+        <li>Excel (avanzado) · MS Office</li>
+        <li>R (análisis estadístico)</li>
+      </ul>
+    </div>
+    <div class="skill-card">
+      <div class="skill-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+      <h4>Habilidades blandas</h4>
+      <ul>
+        <li>Trabajo en equipo · Organización</li>
+        <li>Resolución creativa y proactiva</li>
+        <li>Iniciativa y generación de ideas</li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section id="formacion" class="reveal">
+  <div class="section-head">
+    <div>
+      <div class="label verde">04 — formación</div>
+      <h3>Educación <em>e idiomas</em></h3>
+    </div>
+  </div>
+  <div class="edu-grid">
+    <div class="edu-card">
+      <div style="display:flex;align-items:start;justify-content:space-between;gap:16px">
+        <div>
+          <h4>Licenciatura en Biotecnología</h4>
+          <div class="where">Universidad Nacional del Litoral (UNL), Argentina</div>
+        </div>
+        <span class="badge celeste">2013 — 2020</span>
+      </div>
+      <div class="when">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 10v6a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-6"/><path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="M6 12v5c0 2 3 3 6 3s6-1 6-3v-5"/></svg>
+        Graduada · UNL
+      </div>
+    </div>
+    <div class="lang-card">
+      <h4 style="font-size:15px">Idiomas</h4>
+      <div class="lang-list">
+        <div class="lang-item">
+          <div><strong>Español</strong><br><span>Nativo</span></div>
+          <div class="bar"><i class="es"></i></div>
+        </div>
+        <div class="lang-item">
+          <div><strong>Italiano</strong><br><span>C1</span></div>
+          <div class="bar"><i class="it"></i></div>
+        </div>
+        <div class="lang-item">
+          <div><strong>Inglés</strong><br><span>B2</span></div>
+          <div class="bar"><i class="en"></i></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="split">
+    <div class="train-card">
+      <h4 style="font-size:15px;display:flex;align-items:center;gap:8px">
+        <span style="width:28px;height:28px;border-radius:8px;background:var(--celeste-light);display:grid;place-items:center">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#3A7A96" stroke-width="1.8"><path d="M12 7v5l3 3"/><circle cx="12" cy="12" r="10"/></svg>
+        </span>
+        Formación adicional
+      </h4>
+      <div class="train-list">
+        <div class="train-item">
+          <div class="train-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
+          <div><strong>Quality in the Pharmaceutical Industry (GMP, GLP & GHP)</strong><span>Udemy · Feb 2026</span></div>
+        </div>
+        <div class="train-item">
+          <div class="train-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/></svg></div>
+          <div><strong>ALCOA++ Data Integrity: GxP Compliance Training for Pharma</strong><span>Udemy · Feb 2026</span></div>
+        </div>
+        <div class="train-item">
+          <div class="train-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/><path d="M14 14h.01"/><path d="M14 18h.01"/></svg></div>
+          <div><strong>Excel from Basics to Advanced</strong><span>ECA capacitaciones (Argentina) · 2024</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="pub-card">
+      <div style="display:flex;align-items:center;gap:8px;margin-bottom:10px">
+        <span style="width:28px;height:28px;border-radius:8px;background:var(--verde-light);display:grid;place-items:center">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#3E6B5A" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg>
+        </span>
+        <span style="font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--verde-strong)">Publicación</span>
+        <span class="badge verde" style="margin-left:auto">2025</span>
+      </div>
+      <h4>Genomically-selected antifungal Bacillaceae strains improve wheat yield and baking quality.</h4>
+      <p>Applied Microbiology and Biotechnology (2025).</p>
+      <a href="#" onclick="return false" style="opacity:0.6;cursor:default">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+        Artículo en revista indexada
+      </a>
+      <div style="margin-top:16px;padding:12px;background:var(--bg);border:1px solid var(--line);border-radius:10px;font-size:12.5px;color:var(--muted);line-height:1.6">Investigación sobre cepas de Bacillaceae seleccionadas genómicamente y su impacto en rendimiento de trigo y calidad panadera.</div>
+    </div>
+  </div>
+</section>
+<section id="contacto" class="reveal" style="padding-top:24px">
+  <div class="contact">
+    <div>
+      <div style="display:inline-flex;font-size:11px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--celeste);background:rgba(255,255,255,0.10);padding:6px 10px;border-radius:100px;border:1px solid rgba(255,255,255,0.12)">05 — contacto</div>
+      <h3>¿Trabajamos <em>juntos?</em></h3>
+      <p>Busco oportunidades en microbiología, biología molecular y calidad (GLP/GMP) — idealmente en Valencia a partir de noviembre de 2026. Abierta a posiciones en industria, biotech y centros de investigación.</p>
+      <div class="contact-cards">
+        <a href="mailto:gaidojimenad@gmail.com" class="c-card">
+          <i><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z"/><path d="M22 6 13.3 13.3a2 2 0 0 1-2.6 0L2 6"/></svg></i>
+          <div><strong>gaidojimenad@gmail.com</strong><span>Escríbeme y respondo en 24h</span></div>
+        </a>
+        <a href="tel:+393514140874" class="c-card">
+          <i><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 3.1 5.2 2 2 0 0 1 5 3h3a2 2 0 0 1 2 1.7l.4 2.8a2 2 0 0 1-.6 1.7l-1.4 1.4a16 16 0 0 0 6 6l1.4-1.4a2 2 0 0 1 1.7-.6l2.8.4A2 2 0 0 1 22 16.9Z"/></svg></i>
+          <div><strong>+39 351 414 0874</strong><span>Torino · WhatsApp disponible</span></div>
+        </a>
+        <a href="https://www.linkedin.com/in/jimenagaido" target="_blank" rel="noopener" class="c-card">
+          <i><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6Z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></i>
+          <div><strong>linkedin.com/in/jimenagaido</strong><span>LinkedIn</span></div>
+        </a>
+      </div>
+    </div>
+    <form class="contact-form" onsubmit="return handleSubmit(event)">
+      <h4>Envíame un mensaje</h4>
+      <p>Se abrirá tu cliente de correo con el mensaje listo.</p>
+      <div class="form-grid">
+        <input class="input" type="text" name="name" placeholder="Tu nombre" required>
+        <input class="input" type="email" name="email" placeholder="Tu email" required>
+        <input class="input" type="text" name="subject" placeholder="Asunto" value="" id="subject">
+        <textarea class="input" name="message" placeholder="Hola Jimena, te escribo por..." required></textarea>
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary">
+            Enviar mensaje
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2 11 13"/><path d="M22 2 15 22 11 13 2 9 22 2Z"/></svg>
+          </button>
+          <a href="mailto:gaidojimenad@gmail.com" class="btn btn-ghost" style="flex:0 0 auto">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z"/><path d="M22 6 13.3 13.3a2 2 0 0 1-2.6 0L2 6"/></svg>
+          </a>
+        </div>
+        <span style="font-size:11.5px;color:var(--muted);text-align:center">o descarga el CV en PDF</span>
+      </div>
+    </form>
+  </div>
+</section>
+<footer>
+  <span>© 2026 Jimena Gaido — Biotecnología · Valencia, España · Hecho con rigor y minimalismo</span>
+  <span style="display:flex;gap:14px">
+    <a href="mailto:gaidojimenad@gmail.com">Email</a>
+    <a href="https://www.linkedin.com/in/jimenagaido" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false">Volver arriba ↑</a>
+  </span>
+</footer>
+<script>
+const hamburger = document.getElementById('hamburger');
+const mobileMenu = document.getElementById('mobileMenu');
+hamburger.addEventListener('click', ()=> mobileMenu.classList.toggle('open'));
+mobileMenu.querySelectorAll('a').forEach(a=>a.addEventListener('click', ()=> mobileMenu.classList.remove('open')));
+document.addEventListener('click', (e)=>{
+  if(!mobileMenu.contains(e.target) && !hamburger.contains(e.target)) mobileMenu.classList.remove('open');
+});
+const observer = new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{ if(e.isIntersecting) e.target.classList.add('in') });
+},{threshold:0.08});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+setTimeout(()=> document.querySelectorAll('.reveal').forEach(el=>el.classList.add('in')), 100);
+function handleSubmit(e){
+  e.preventDefault();
+  const fd = new FormData(e.target);
+  const name = fd.get('name');
+  const email = fd.get('email');
+  const subject = fd.get('subject') || `Contacto web — ${name}`;
+  const message = fd.get('message');
+  const body = `${message}\n\n—\n${name} (${email})`;
+  window.location.href = `mailto:gaidojimenad@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  return false;
+}
+</script>
+</body>
+</html>
