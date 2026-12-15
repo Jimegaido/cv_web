@@ -93,6 +93,7 @@ section{padding:64px 0}
 .tl-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 16px}
 .tl-item h3{font-size:1.1rem;font-weight:700}
 .period{font-family:var(--f-mono);font-size:.8rem;color:var(--accent);background:var(--soft);padding:3px 11px;border-radius:999px;white-space:nowrap}
+.tl-intro{color:var(--muted);font-size:.95rem;margin-bottom:12px}
 .org{color:var(--accent);font-weight:600;font-size:.94rem;margin:4px 0 12px}
 .clean-list{list-style:none;display:flex;flex-direction:column;gap:8px}
 .clean-list li{position:relative;padding-left:18px;color:var(--muted);font-size:.95rem}
@@ -171,7 +172,71 @@ footer{text-align:center;padding:28px 24px 44px;color:var(--muted);font-size:.86
   .case-card.hidden{display:flex!important}
   .contact-card{background:#fff;color:var(--ink);border:1px solid var(--line)}
 }
+
+/* ===== Refinamiento visual ===== */
+:root{--dark:#1d1636;--dark-2:#2a2050;--lav:#cfc5f0}
+main>section:nth-of-type(even){background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.section-title::after{content:"";display:block;width:44px;height:3px;border-radius:2px;background:var(--accent);margin-top:12px}
+.hero{background-color:var(--dark);background-image:radial-gradient(rgba(255,255,255,.11) 1px,transparent 1px),radial-gradient(ellipse at 85% 0%,rgba(122,100,200,.35),transparent 55%);background-size:22px 22px,100% 100%;padding:72px 0 80px}
+.hero h1{color:#fff;font-size:clamp(2.6rem,5.5vw,4rem)}
+.hero-sub{color:var(--lav)}
+.hero-desc{color:rgba(255,255,255,.88)}
+.hero .btn-primary{background:#fff;color:var(--accent-2)}
+.hero .btn-primary:hover{background:var(--soft)}
+.hero .btn-secondary{background:transparent;color:#fff;border-color:rgba(255,255,255,.4)}
+.hero .btn-secondary:hover{border-color:#fff;color:#fff}
+.facts{box-shadow:0 24px 60px rgba(0,0,0,.35);border:0}
+.facts-head{background:linear-gradient(135deg,var(--accent),var(--dark-2))}
+.card{box-shadow:0 1px 2px rgba(20,24,33,.04);transition:box-shadow .25s,transform .25s,border-color .25s}
+.card:hover{box-shadow:0 12px 30px rgba(59,47,99,.10);border-color:#d5cde8}
+.card h3{letter-spacing:-.01em}
+.card.tint{border-top:3px solid var(--accent)}
+.rows{border-top:2px solid var(--accent)}
+.row .n{font-weight:500}
+.timeline::before{background:linear-gradient(var(--accent),var(--line))}
+.tl-item::before{box-shadow:0 0 0 5px var(--soft)}
+.period{background:var(--accent);color:#fff}
+.contact-card{background:var(--dark);background-image:radial-gradient(rgba(255,255,255,.09) 1px,transparent 1px),radial-gradient(ellipse at 90% 0%,rgba(122,100,200,.4),transparent 55%);background-size:22px 22px,100% 100%}
+footer{background:var(--dark);color:rgba(255,255,255,.7);border-top:0}
+.js .rv{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}}
+@media print{
+  main>section:nth-of-type(even){background:none}
+  .hero{background:none}.hero h1,.hero-sub,.hero-desc{color:var(--ink)}
+  .rv{opacity:1!important;transform:none!important}
+  footer{background:none;color:var(--muted)}
+}
+
+/* ===== Segunda pasada: más sobrio y pulido ===== */
+section{padding:84px 0}
+.section-title{font-size:clamp(1.7rem,3.2vw,2.3rem);letter-spacing:-.03em;font-weight:800}
+.section-header{margin-bottom:38px}
+.card{border-radius:10px}
+.facts{border-radius:14px}
+.btn,.nav-cta,.filter-btn{border-radius:8px}
+.hero{border-bottom:3px solid var(--accent)}
+.hero-sub{letter-spacing:-.005em}
+.site-header{box-shadow:0 1px 0 var(--line)}
+.nav-links a.active{color:var(--accent);background:var(--soft)}
+.fact b{color:var(--accent-2)}
+.fact{padding:16px 22px}
+.steps dd:nth-of-type(3){background:var(--soft);color:var(--ink);padding:10px 14px;border-radius:8px;border-left:3px solid var(--accent)}
+.steps dt:nth-of-type(3){padding-top:10px}
+.case-card h3{padding-bottom:12px;margin-bottom:14px;border-bottom:1px solid var(--line)}
+.pub-year{border-radius:6px}
+.case-tag,.skill-pill,.period{border-radius:6px}
+.contact-card{border-radius:16px}
+.row{padding:26px 0}
+.row h3{font-size:1.15rem}
+@media (max-width:768px){section{padding:52px 0}}
+
+.lang{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.lang button{background:var(--card);border:0;padding:6px 9px;font:600 .78rem var(--f-body);color:var(--muted);cursor:pointer}
+.lang button+button{border-left:1px solid var(--line)}
+.lang button.on{background:var(--accent);color:#fff}
 </style>
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
 <div id="progress" aria-hidden="true"></div>
@@ -190,7 +255,8 @@ footer{text-align:center;padding:28px 24px 44px;color:var(--muted);font-size:.86
         <li><a href="#formacion">Formación</a></li>
         <li><a href="#hobbies">Hobbies</a></li>
       </ul>
-      <a href="#contacto" class="nav-cta">Contacto</a>
+      <div class="lang" role="group" aria-label="Idioma / Language / Lingua"><button type="button" data-lang="es" class="on">ES</button><button type="button" data-lang="en">EN</button><button type="button" data-lang="it">IT</button></div>
+        <a href="#contacto" class="nav-cta">Contacto</a>
       <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks">Menú</button>
     </div>
   </div>
@@ -270,7 +336,7 @@ footer{text-align:center;padding:28px 24px 44px;color:var(--muted);font-size:.86
         <div class="card tint">
           <h3>Análisis de datos y herramientas digitales</h3>
           <ul class="clean-list">
-            <li>Procesamiento estadístico y visualización de resultados experimentales con R/RStudio, Excel avanzado y GraphPad Prism</li>
+            <li>Procesamiento estadístico y visualización de resultados experimentales con Excel avanzado</li>
             <li>Rigor metodológico y claridad en la presentación de informes técnicos</li>
           </ul>
         </div>
@@ -300,29 +366,37 @@ footer{text-align:center;padding:28px 24px 44px;color:var(--muted);font-size:.86
         <div class="tl-item">
           <div class="tl-top"><h3>Analista de Laboratorio e Investigadora en Formación (Beca Doctoral)</h3><span class="period">4 años y 9 meses</span></div>
           <p class="org">CONICET · Universidad Nacional del Litoral (UNL)</p>
+          <p class="tl-intro">Trabajo diario combinando microbiología y biología molecular, enfocado en análisis rutinarios, puesta a punto de ensayos y cumplimiento de procedimientos normalizados de trabajo (PNT) con control de trazabilidad.</p>
           <ul class="clean-list">
-            <li>Ejecución integral de ensayos de microbiología y biología molecular vegetal en proyectos de investigación aplicada.</li>
-            <li>Puesta a punto y estandarización de protocolos analíticos (extracción de ADN y ARN, PCR, RT-qPCR, ensayos de antagonismo microbiano y screening).</li>
-            <li>Gestión, conservación en glicerol y trazabilidad completa del cepario bacteriano y fúngico, preparación de medios y control de esterilidad.</li>
-            <li>Análisis estadístico de datos en R y redacción de informes técnicos y manuscritos científicos.</li>
+            <li>Ejecución de técnicas microbiológicas en condiciones estériles: siembra en placa, recuento de UFC, screening de cepas, mantenimiento de colecciones microbianas y preparación de medios de cultivo, reactivos y soluciones según PNT.</li>
+            <li>Extracción, purificación y cuantificación de ADN y ARN (alrededor de 40 muestras semanales) mediante NanoDrop y electroforesis, junto con ensayos de PCR y RT-qPCR.</li>
+            <li>Diseño y puesta a punto de ensayos de clonado molecular y fenotipado, colaborando en la planificación de muestreos.</li>
+            <li>Mantenimiento preventivo de rutina, verificación funcional y seguimiento de calibraciones de equipos (termocicladores, cabinas de flujo laminar y autoclaves).</li>
+            <li>Registro y análisis de datos experimentales en Excel, cuidando la trazabilidad de cada muestra.</li>
+            <li>Formación práctica de personal en prácticas en técnicas asépticas, biología molecular y seguimiento de protocolos.</li>
           </ul>
         </div>
         <div class="tl-item">
-          <div class="tl-top"><h3>Técnica de Laboratorio y Apoyo en Proyectos de Bioinsumos</h3><span class="period">2 años y 4 meses</span></div>
-          <p class="org">Facultad de Ciencias Agrarias · Universidad Nacional del Litoral (UNL)</p>
+          <div class="tl-top"><h3>Técnica de Laboratorio de I+D</h3><span class="period">2 años y 4 meses</span></div>
+          <p class="org">Facultad de Ciencias Agrarias (UNL)</p>
+          <p class="tl-intro">Desarrollo y control microbiológico y fisicoquímico de bioinsumos y formulaciones, incluyendo ensayos de eficacia para clientes y socios externos bajo protocolos definidos.</p>
           <ul class="clean-list">
-            <li>Control fisicoquímico rutinario (pH, conductividad eléctrica y espectrofotometría UV-Vis) y microbiológico (filtración por membrana y recuentos en placa) en aguas, soluciones nutritivas y formulaciones.</li>
-            <li>Participación en evaluaciones de bioinsumos bajo protocolos definidos para terceros y socios externos.</li>
-            <li>Mantenimiento preventivo de rutina, limpieza y verificación operativa de equipos de laboratorio (cabinas de flujo laminar, autoclaves, termocicladores y espectrofotómetros).</li>
+            <li>Control fisicoquímico rutinario de muestras de agua, soluciones nutritivas y formulaciones mediante mediciones de pH, conductividad eléctrica (CE) y espectrofotometría UV-Vis.</li>
+            <li>Aislamiento y caracterización de cepas bacterianas (<em>Bacillus</em> spp.) y obtención de metabolitos mediante filtración por membrana.</li>
+            <li>Conservación, catalogación y control de estabilidad de la colección de cepas bacterianas y fúngicas (cepario).</li>
+            <li>Detección de fuentes de contaminación e implementación de medidas correctivas, formando al equipo para reforzar las técnicas asépticas del laboratorio.</li>
+            <li>Registro trazable de datos experimentales y elaboración de informes técnicos de resultados.</li>
           </ul>
         </div>
         <div class="tl-item">
-          <div class="tl-top"><h3>Prácticas de Laboratorio en Microbiología y Biotecnología</h3><span class="period">1 año y 1 mes</span></div>
-          <p class="org">Facultad de Bioquímica y Ciencias Biológicas · Universidad Nacional del Litoral (UNL)</p>
+          <div class="tl-top"><h3>Técnica de Laboratorio (Prácticas)</h3><span class="period">1 año y 1 mes</span></div>
+          <p class="org">Facultad de Bioquímica y Ciencias Biológicas (UNL)</p>
+          <p class="tl-intro">Prácticas de laboratorio centradas en el aislamiento, recuento y caracterización de microorganismos ambientales.</p>
           <ul class="clean-list">
-            <li>Preparación de medios de cultivo y reactivos, esterilización en autoclave y trabajo en condiciones asépticas.</li>
-            <li>Siembra, aislamiento y caracterización morfológica y bioquímica de cepas microbianas.</li>
-            <li>Obtención de metabolitos bacterianos mediante discos de filtración por membrana y soporte en ensayos de rutina.</li>
+            <li>Aislamiento y recuento microbiano mediante siembra en placa, Número Más Probable (NMP) y determinación de coliformes totales y termotolerantes.</li>
+            <li>Caracterización morfológica, tintorial (tinciones microbiológicas) y bioquímica de cepas bacterianas.</li>
+            <li>Cultivo y mantenimiento de bacterias aerobias y anaerobias en condiciones asépticas, junto con observación por microscopía óptica.</li>
+            <li>Preparación de medios de cultivo, reactivos y esterilización de material en autoclave siguiendo protocolos de bioseguridad.</li>
           </ul>
         </div>
       </div>
@@ -348,7 +422,7 @@ footer{text-align:center;padding:28px 24px 44px;color:var(--muted);font-size:.86
             <dl class="steps">
               <dt>Problema</dt><dd>Las plantas de los ensayos no crecían de manera uniforme.</dd>
               <dt>Análisis</dt><dd>Detecté que se debía a variaciones en la calidad del agua.</dd>
-              <dt>Resolución</dt><dd>Implementé un control estricto de su conductividad eléctrica para asegurar condiciones constantes y obtener resultados confiables y reproducibles.</dd>
+              <dt>Resolución</dt><dd>Implementé un control estricto y periódico de su conductividad eléctrica para asegurar condiciones constantes y obtener resultados confiables y reproducibles.</dd>
             </dl>
           </div>
           <span class="case-tag">Calidad y Aguas</span>
@@ -358,8 +432,8 @@ footer{text-align:center;padding:28px 24px 44px;color:var(--muted);font-size:.86
             <h3>Reorganización y trazabilidad del cepario</h3>
             <dl class="steps">
               <dt>Problema</dt><dd>El cepario no contaba con un registro digital ni con un sistema de codificación.</dd>
-              <dt>Análisis</dt><dd>Para encontrar una cepa había que leer el nombre anotado en la tapa de cada tubo, lo que resultaba lento, provocaba que los rótulos se borraran y obligaba a mantener el congelador abierto demasiado tiempo.</dd>
-              <dt>Resolución</dt><dd>Implementé un inventario en Excel asignando un código único a cada cepa con su ubicación exacta por caja y gradilla, junto con un rotulado claro y resistente. Esto agilizó la búsqueda de muestras, redujo el tiempo de apertura del congelador para cuidar la cadena de frío y aseguró la trazabilidad e integridad del registro de toda la colección.</dd>
+              <dt>Análisis</dt><dd>Para encontrar una cepa había que leer el nombre anotado en la tapa de cada tubo, lo que resultaba lento, provocaba que los rótulos se borraran y obligaba a mantener el ultrafreezer abierto demasiado tiempo.</dd>
+              <dt>Resolución</dt><dd>Implementé un inventario en Excel asignando un código único a cada cepa con su ubicación exacta por caja y gradilla, junto con un rotulado claro y resistente. Esto agilizó la búsqueda de muestras, redujo el tiempo de apertura del ultrafreezer para cuidar la cadena de frío y aseguró la trazabilidad e integridad del registro de toda la colección.</dd>
             </dl>
           </div>
           <span class="case-tag">Calidad y Trazabilidad</span>
@@ -492,13 +566,13 @@ footer{text-align:center;padding:28px 24px 44px;color:var(--muted);font-size:.86
   <section id="hobbies">
     <div class="container">
       <div class="section-header"><h2 class="section-title">Más allá del laboratorio</h2>
-        <p class="section-lead">Cuando cierro el laboratorio, esto es lo que me gusta hacer:</p></div>
+        <p class="section-lead">Fuera del laboratorio, así paso mi tiempo:</p></div>
       <div class="rows">
-        <div class="row"><span class="n">01</span><h3>Cosmética y formulación</h3></div>
-        <div class="row"><span class="n">02</span><h3>Maquillaje</h3></div>
-        <div class="row"><span class="n">03</span><h3>Cocina y repostería</h3></div>
-        <div class="row"><span class="n">04</span><h3>Lectura</h3></div>
-        <div class="row"><span class="n">05</span><h3>Patinaje</h3></div>
+        <div class="row"><span class="n">01</span><h3>Cosmética y formulación</h3><p>Me interesa leer sobre ingredientes activos, química cosmética y cuidado de la barrera cutánea.</p></div>
+        <div class="row"><span class="n">02</span><h3>Maquillaje</h3><p>Aprender y practicar técnicas nuevas.</p></div>
+        <div class="row"><span class="n">03</span><h3>Cocina</h3><p>Cocinar en casa.</p></div>
+        <div class="row"><span class="n">04</span><h3>Lectura</h3><p>Leer ficción que invita a pensar.</p></div>
+        <div class="row"><span class="n">05</span><h3>Patinaje</h3><p>Patinar al aire libre.</p></div>
       </div>
     </div>
   </section>
@@ -539,7 +613,7 @@ document.querySelectorAll(".copy-email-btn").forEach(btn=>{
     try{await navigator.clipboard.writeText(email)}catch(e){
       const t=document.createElement("input");t.value=email;document.body.appendChild(t);t.select();document.execCommand("copy");t.remove();
     }
-    btn.textContent="¡Correo copiado!";
+    btn.textContent=({es:"¡Correo copiado!",en:"Email copied!",it:"Email copiata!"})[cur]||"¡Correo copiado!";
     setTimeout(()=>{btn.textContent=orig},2200);
   });
 });
@@ -555,6 +629,40 @@ fbs.forEach(b=>b.addEventListener("click",()=>{
     if(show){c.classList.remove("fade");void c.offsetWidth;c.classList.add("fade")}
   });
 }));
+
+// Aparición suave de las secciones al hacer scroll
+const rv=[...document.querySelectorAll("main > section:not(.hero) .container")];
+rv.forEach(e=>e.classList.add("rv"));
+if("IntersectionObserver" in window){
+  const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{threshold:.08});
+  rv.forEach(e=>io.observe(e));
+}else{rv.forEach(e=>e.classList.add("in"))}
+
+// Resaltar en el menú la sección que se está leyendo
+const spyLinks=[...document.querySelectorAll(".nav-links a")];
+const spyMap=new Map(spyLinks.map(a=>[a.getAttribute("href").slice(1),a]));
+if("IntersectionObserver" in window){
+  const spy=new IntersectionObserver(es=>es.forEach(x=>{
+    if(x.isIntersecting){spyLinks.forEach(a=>a.classList.remove("active"));const a=spyMap.get(x.target.id);if(a)a.classList.add("active")}
+  }),{rootMargin:"-45% 0px -50% 0px"});
+  spyMap.forEach((a,id)=>{const el=document.getElementById(id);if(el)spy.observe(el)});
+}
+
+// Cambio de idioma ES / EN / IT
+var cur="es";
+const TR={"en": {"Quién soy": "Who I am", "Qué aporto": "What I offer", "Puestos": "Roles", "Experiencia": "Experience", "Casos resueltos": "Case studies", "Publicaciones": "Publications", "Formación": "Education", "Hobbies": "Interests", "Contacto": "Contact", "Menú": "Menu", "Biotecnóloga | Analista": "Biotechnologist | QC / R&D Laboratory Analyst | Microbiology and Molecular Biology", "BiotecnólogaValencia": "Biotechnologist<br />Valencia, Spain", "Jimena Gaido · Biotecn": "Jimena Gaido · Biotechnologist · Valencia, Spain", "Soy biotecnóloga con m": "I am a biotechnologist with more than 5 years of experience in microbiology and molecular biology laboratories. Based in Valencia, I aim to bring my experimental experience, analytical judgement and training in quality standards (GMP, GLP, ISO/IEC 17025) to Quality Control or R&D teams in the cosmetics or pharmaceutical industries.", "Contactar": "Get in touch", "Copiar email": "Copy email", "Titulación": "Degree", "Calidad": "Quality", "Ciudadanía": "Citizenship", "Disponibilidad": "Availability", "+5 años en laboratorio": "5+ years in the lab", "Equivalencia Máster (MICIU)": "Master's equivalence (MICIU)", "Italiana (UE)": "Italian (EU)", "Inmediata · vehículo propio": "Immediate · own vehicle", "Experiencia en laboratorio": "Laboratory experience", "Mi trabajo en la práct": "My work in practice: cases I solved in the lab", "Publicaciones y manuscritos": "Publications and manuscripts", "Formación académica y": "Education and quality", "Idiomas": "Languages", "Más allá del laboratorio": "Beyond the laboratory", "Puestos de interés": "Roles of interest", "Soy licenciada en Biot": "I hold a degree in Biotechnology and my career has always been tied to laboratory work: understanding what happens in a sample, adjusting protocols and keeping every assay traceable. For more than 5 years I worked in microbiology and molecular biology laboratories, a period in which I developed analytical methods, diagnosed and corrected technical failures and organised workflows to obtain reproducible data.", "Actualmente atravieso": "I am currently going through a professional transition after settling in Valencia, where I want to take the step into industry. My goal is to join Quality Control or R&D teams in the cosmetics or pharmaceutical sector, contributing analytical judgement to solve laboratory problems and training in quality standards in real production environments.", "Microbiología aplicada": "Applied microbiology", "Biología molecular y a": "Molecular biology and physicochemical analysis", "Calidad, documentación": "Quality, documentation and data integrity", "Análisis de datos y h": "Data analysis and digital tools", "Siembra en placa y re": "Plate seeding and counts (CFU and MPN of aerobic microorganisms, fungi and coliforms)", "Filtración por membrana": "Membrane filtration", "Tinción de Gram y car": "Gram staining and biochemical characterisation", "Preparación de stocks": "Preparation of glycerol stocks", "Gestión del cepario (": "Management of the (bacterial and fungal) strain collection under sterile conditions", "Extracción y purifica": "DNA and RNA extraction and purification", "Control de concentrac": "Concentration and integrity checks (NanoDrop and gel electrophoresis)", "Diseño de cebadores": "Primer design", "PCR convencional y RT": "Conventional PCR and RT-qPCR", "Mediciones rutinarias": "Routine pH, electrical conductivity and UV-Vis spectrophotometry measurements", "Formación específica": "Specific training in GMP, GLP, ALCOA++ and ISO/IEC 17025:2017", "Hábito de trabajo baj": "Working habitually under standard operating procedures (SOPs)", "Registro riguroso de": "Rigorous recording of raw data", "Trazabilidad de muest": "Traceability of samples and reagents", "Gestión de desvíos": "Deviation management", "Procesamiento estadís": "Statistical processing and visualisation of experimental results with advanced Excel", "Rigor metodológico y": "Methodological rigour and clarity in presenting technical reports", "Busco posiciones técn": "I am looking for technical laboratory positions in the cosmetics or pharmaceutical industries.", "Analista de Control d": "Quality Control (QC) Analyst", "Control microbiológic": "Microbiological and physicochemical control of raw materials, process water, bulk products and finished products against specifications.", "Técnico / Analista de": "Microbiology Technician / Analyst", "Recuentos microbiológ": "Microbial counts, environmental monitoring, cleaning validation, strain maintenance and preservative efficacy testing.", "Técnico / Especialist": "R&D Technician / Specialist", "Desarrollo y puesta a": "Development and set-up of analytical methods, stability testing and experimental support in formulation or bio-inputs.", "Técnico de Garantía d": "Quality Assurance (QA) Technician", "Gestión documental, r": "Document management, writing and review of SOPs, deviation follow-up, corrective actions and data integrity control.", "Español": "Spanish", "Italiano": "Italian", "Inglés": "English", "Nativo": "Native", "Nivel C1": "Level C1", "Nivel B2": "Level B2", "Fuera del laboratorio,": "Outside the lab, this is how I spend my time:", "Cosmética y formulaci": "Cosmetics and formulation", "Me interesa leer sobr": "I am interested in reading about active ingredients, cosmetic chemistry and skin barrier care.", "Maquillaje": "Makeup", "Aprender y practicar": "Learning and practising new techniques.", "Cocina": "Cooking", "Cocinar en casa.": "Cooking at home.", "Lectura": "Reading", "Leer ficción que invi": "Reading fiction that invites thought.", "Patinaje": "Skating", "Patinar al aire libre.": "Skating outdoors.", "Si buscas incorporar": "If you are looking to add someone with real laboratory experience, analytical judgement and quality training to your team in Valencia, you can write to me directly by email or connect with me on LinkedIn.", "Enviar correo": "Send email", "Copiar correo": "Copy email", "Ver perfil en LinkedIn": "View LinkedIn profile", "Valencia, España · Dis": "Valencia, Spain · Immediately available · Own vehicle"}, "it": {"Quién soy": "Chi sono", "Qué aporto": "Cosa offro", "Puestos": "Ruoli", "Experiencia": "Esperienza", "Casos resueltos": "Casi risolti", "Publicaciones": "Pubblicazioni", "Formación": "Formazione", "Hobbies": "Interessi", "Contacto": "Contatti", "Menú": "Menu", "Biotecnóloga | Analista": "Biotecnologa | Analista di laboratorio QC / R&S | Microbiologia e Biologia Molecolare", "BiotecnólogaValencia": "Biotecnologa<br />Valencia, Spagna", "Jimena Gaido · Biotecn": "Jimena Gaido · Biotecnologa · Valencia, Spagna", "Soy biotecnóloga con m": "Sono una biotecnologa con oltre 5 anni di esperienza in laboratori di microbiologia e biologia molecolare. Residente a Valencia, desidero mettere a disposizione la mia esperienza sperimentale, il mio spirito analitico e la mia formazione sulle normative di qualità (GMP, GLP, ISO/IEC 17025) in team di Controllo Qualità o R&S nei settori cosmetico o farmaceutico.", "Contactar": "Contattami", "Copiar email": "Copia email", "Titulación": "Titolo", "Calidad": "Qualità", "Ciudadanía": "Cittadinanza", "Disponibilidad": "Disponibilità", "+5 años en laboratorio": "Oltre 5 anni in laboratorio", "Equivalencia Máster (MICIU)": "Equivalenza Master (MICIU)", "Italiana (UE)": "Italiana (UE)", "Inmediata · vehículo propio": "Immediata · veicolo proprio", "Experiencia en laboratorio": "Esperienza in laboratorio", "Mi trabajo en la práct": "Il mio lavoro nella pratica: casi risolti in laboratorio", "Publicaciones y manuscritos": "Pubblicazioni e manoscritti", "Formación académica y": "Formazione accademica e qualità", "Idiomas": "Lingue", "Más allá del laboratorio": "Oltre il laboratorio", "Puestos de interés": "Posizioni di interesse", "Soy licenciada en Biot": "Sono laureata in Biotecnologie e il mio percorso è sempre stato legato al lavoro di laboratorio: capire cosa accade in un campione, mettere a punto i protocolli e garantire la tracciabilità di ogni saggio. Per più di 5 anni ho lavorato in laboratori di microbiologia e biologia molecolare, un periodo in cui ho messo a punto metodi analitici, diagnosticato e corretto problemi tecnici e organizzato i flussi di lavoro per ottenere dati riproducibili.", "Actualmente atravieso": "Attualmente sto vivendo una fase di transizione professionale dopo essermi stabilita a Valencia, dove desidero entrare nel mondo dell'industria. Il mio obiettivo è unirmi a team di Controllo Qualità o R&S del settore cosmetico o farmaceutico, mettendo a disposizione spirito analitico per risolvere problemi di laboratorio e formazione sulle normative di qualità in contesti produttivi reali.", "Microbiología aplicada": "Microbiologia applicata", "Biología molecular y a": "Biologia molecolare e analisi fisico-chimiche", "Calidad, documentación": "Qualità, documentazione e integrità dei dati", "Análisis de datos y h": "Analisi dei dati e strumenti digitali", "Siembra en placa y re": "Semina su piastra e conte (UFC e MPN di microrganismi aerobi, funghi e coliformi)", "Filtración por membrana": "Filtrazione su membrana", "Tinción de Gram y car": "Colorazione di Gram e caratterizzazione biochimica", "Preparación de stocks": "Preparazione di stock in glicerolo", "Gestión del cepario (": "Gestione della collezione di ceppi (batterici e fungini) in condizioni di sterilità", "Extracción y purifica": "Estrazione e purificazione di DNA e RNA", "Control de concentrac": "Controllo di concentrazione e integrità (NanoDrop ed elettroforesi su gel)", "Diseño de cebadores": "Progettazione di primer", "PCR convencional y RT": "PCR convenzionale e RT-qPCR", "Mediciones rutinarias": "Misurazioni di routine di pH, conducibilità elettrica e spettrofotometria UV-Vis", "Formación específica": "Formazione specifica su GMP, GLP, ALCOA++ e ISO/IEC 17025:2017", "Hábito de trabajo baj": "Abitudine a lavorare secondo procedure operative standard (SOP)", "Registro riguroso de": "Registrazione rigorosa dei dati primari", "Trazabilidad de muest": "Tracciabilità di campioni e reagenti", "Gestión de desvíos": "Gestione delle deviazioni", "Procesamiento estadís": "Elaborazione statistica e visualizzazione dei risultati sperimentali con Excel avanzato", "Rigor metodológico y": "Rigore metodologico e chiarezza nella presentazione di report tecnici", "Busco posiciones técn": "Cerco posizioni tecniche di laboratorio nei settori cosmetico o farmaceutico.", "Analista de Control d": "Analista di Controllo Qualità (QC)", "Control microbiológic": "Controllo microbiologico e fisico-chimico di materie prime, acque di processo, prodotti sfusi e prodotti finiti secondo specifica.", "Técnico / Analista de": "Tecnico / Analista di Microbiologia", "Recuentos microbiológ": "Conte microbiche, controllo ambientale, validazione della pulizia, mantenimento dei ceppi e test di efficacia dei conservanti.", "Técnico / Especialist": "Tecnico / Specialista R&S", "Desarrollo y puesta a": "Sviluppo e messa a punto di metodi analitici, test di stabilità e supporto sperimentale nella formulazione o nei bioinput.", "Técnico de Garantía d": "Tecnico di Assicurazione Qualità (QA)", "Gestión documental, r": "Gestione documentale, redazione e revisione di SOP, monitoraggio delle deviazioni, azioni correttive e controllo dell'integrità dei dati.", "Español": "Spagnolo", "Italiano": "Italiano", "Inglés": "Inglese", "Nativo": "Madrelingua", "Nivel C1": "Livello C1", "Nivel B2": "Livello B2", "Fuera del laboratorio,": "Fuori dal laboratorio, ecco come passo il mio tempo:", "Cosmética y formulaci": "Cosmetica e formulazione", "Me interesa leer sobr": "Mi interessa leggere di principi attivi, chimica cosmetica e cura della barriera cutanea.", "Maquillaje": "Trucco", "Aprender y practicar": "Imparare e praticare tecniche nuove.", "Cocina": "Cucina", "Cocinar en casa.": "Cucinare in casa.", "Lectura": "Lettura", "Leer ficción que invi": "Leggere narrativa che invita a riflettere.", "Patinaje": "Pattinaggio", "Patinar al aire libre.": "Pattinare all'aperto.", "Si buscas incorporar": "Se cerchi qualcuno con esperienza reale in laboratorio, spirito analitico e formazione sulla qualità per il tuo team a Valencia, puoi scrivermi direttamente via email o connetterti con me su LinkedIn.", "Enviar correo": "Invia email", "Copiar correo": "Copia email", "Ver perfil en LinkedIn": "Vedi profilo LinkedIn", "Valencia, España · Dis": "Valencia, Spagna · Disponibilità immediata · Veicolo proprio"}};
+const TITLES={es:document.title,en:"Jimena Gaido | Biotechnologist · QC / R&D Laboratory Analyst",it:"Jimena Gaido | Biotecnologa · Analista di laboratorio QC / R&S"};
+const SEL=".nav-links a,.nav-cta,.menu-toggle,.btn,.hero-sub,.hero-desc,.facts-head p,.fact span,.fact b,.section-title,.section-lead,.card h3,.card p,.card li,.row h3,.row p,footer,.contact-card h2,.contact-card p,.contact-meta";
+const tEls=[...document.querySelectorAll(SEL)].map(e=>({e,es:e.innerHTML,t:e.textContent.replace(/\s+/g," ").trim()}));
+function look(l,t){const D=TR[l];if(D[t]!==undefined&&t.length<20)return D[t];for(const k in D){if(k.length>=20&&t.startsWith(k))return D[k]}return null}
+function setLang(l){
+  cur=l;document.documentElement.lang=l;document.title=TITLES[l];
+  tEls.forEach(o=>{if(l==="es"){o.e.innerHTML=o.es}else{const v=look(l,o.t);o.e.innerHTML=v===null?o.es:v}});
+  document.querySelectorAll(".lang button").forEach(b=>b.classList.toggle("on",b.dataset.lang===l));
+  try{localStorage.setItem("lang",l)}catch(e){}
+}
+document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.lang)));
+try{const sv=localStorage.getItem("lang");if(sv&&sv!=="es"&&TR[sv])setLang(sv)}catch(e){}
 </script>
 </body>
 </html>
