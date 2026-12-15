@@ -4,48 +4,29 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Jimena Gaido | Biotecnóloga · Analista de Laboratorio QC / I+D</title>
-  <meta name="description" content="Portafolio profesional de Jimena Gaido. Biotecnóloga con más de 5 años de experiencia en laboratorios de microbiología y biología molecular, establecida en Valencia." />
-
-  <!-- Google Fonts: Plus Jakarta Sans y Inter -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
-
+  <meta name="description" content="Portafolio profesional de Jimena Gaido, licenciada en Biotecnología con más de 5 años de experiencia en microbiología, biología molecular y calidad en Valencia, España." />
   <style>
-    /* ==========================================================================
-       1. VARIABLES DE DISEÑO Y RESET ESTABLE
-       ========================================================================== */
     :root {
-      --bg-cream: #FAF9F6;
-      --surface-white: #FFFFFF;
-      --text-primary: #1F2937;
-      --text-secondary: #4B5563;
-      --border-subtle: rgba(31, 41, 55, 0.08);
-
-      /* Paleta Pastel Suave */
-      --lavender-bg: #F3EFFB;
-      --lavender-border: #DFD5F5;
-      --lavender-accent: #6D4AFF;
-
-      --mint-bg: #ECF8F3;
-      --mint-border: #C7EBDD;
-      --mint-accent: #1B7A56;
-
-      --sky-bg: #EEF6FC;
-      --sky-border: #CBE2F6;
-      --sky-accent: #1D6FA5;
-
-      --peach-bg: #FDF2EC;
-      --peach-border: #F7D8C6;
-      --peach-accent: #B85627;
-
-      --radius-card: 16px;
-      --radius-pill: 9999px;
-      --shadow-card: 0 8px 24px -6px rgba(31, 41, 55, 0.05);
-      --shadow-card-hover: 0 14px 30px -8px rgba(31, 41, 55, 0.10);
+      --bg-page: #fdfcfb;
+      --bg-card: #ffffff;
+      --pastel-lavender: #f3effb;
+      --pastel-lavender-strong: #e4dbf8;
+      --pastel-mint: #eef8f4;
+      --pastel-blue: #eef5fc;
+      --pastel-peach: #fdf3ec;
+      --text-main: #1e2430;
+      --text-muted: #525b6c;
+      --accent: #5b4b8a;
+      --accent-hover: #473970;
+      --accent-dark: #1e2430;
+      --border-soft: #e7e3f0;
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --radius-pill: 999px;
+      --shadow-soft: 0 6px 24px rgba(30, 36, 48, 0.04);
     }
 
-    *, *::before, *::after {
+    * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
@@ -53,263 +34,186 @@
 
     html {
       scroll-behavior: smooth;
-      font-size: 16px;
+      scroll-padding-top: 84px;
     }
 
     body {
-      background-color: var(--bg-cream);
-      color: var(--text-primary);
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
       line-height: 1.65;
+      font-size: 16px;
       -webkit-font-smoothing: antialiased;
-      overflow-x: hidden;
     }
 
-    h1, h2, h3, .font-display {
-      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-      color: var(--text-primary);
-      line-height: 1.25;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    ul {
-      list-style: none;
-    }
-
-    button {
-      font-family: inherit;
-      cursor: pointer;
-    }
-
-    /* ==========================================================================
-       2. CONTENEDOR Y ESTRUCTURA DE SECCIONES
-       ========================================================================== */
-    .container {
-      width: 100%;
-      max-width: 1040px;
-      margin: 0 auto;
-      padding: 0 24px;
-    }
-
-    section[id] {
-      scroll-margin-top: 84px;
-      padding: 56px 0;
-    }
-
-    .section-header {
-      margin-bottom: 28px;
-    }
-
-    .section-eyebrow {
-      display: inline-block;
-      padding: 5px 14px;
-      border-radius: var(--radius-pill);
-      font-size: 0.75rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      margin-bottom: 10px;
-    }
-
-    .section-title {
-      font-size: clamp(1.65rem, 3vw, 2.2rem);
-      font-weight: 700;
-      letter-spacing: -0.02em;
-    }
-
-    .section-subtitle {
-      margin-top: 10px;
-      font-size: 1.05rem;
-      color: var(--text-secondary);
-      max-width: 760px;
-    }
-
-    /* ==========================================================================
-       3. BARRA DE NAVEGACIÓN SUPERIOR FIJA
-       ========================================================================== */
-    .navbar {
+    /* Barra de navegación superior */
+    .site-header {
       position: sticky;
       top: 0;
       z-index: 100;
-      background-color: rgba(255, 255, 255, 0.88);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--border-subtle);
+      background: rgba(253, 252, 251, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-soft);
     }
 
-    .navbar-inner {
+    .nav-container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 12px 24px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      min-height: 68px;
       gap: 16px;
-      padding-top: 8px;
-      padding-bottom: 8px;
     }
 
     .brand {
       display: inline-flex;
       align-items: center;
       gap: 10px;
-      font-family: 'Plus Jakarta Sans', sans-serif;
+      text-decoration: none;
+      color: var(--text-main);
       font-weight: 700;
-      font-size: 1rem;
-      color: var(--text-primary);
+      font-size: 1.05rem;
       flex-shrink: 0;
     }
 
     .brand-badge {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background-color: var(--pastel-lavender);
+      border: 1px solid var(--pastel-lavender-strong);
+      color: var(--accent);
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      width: 36px;
-      height: 36px;
-      border-radius: var(--radius-pill);
-      background-color: var(--lavender-bg);
-      border: 1px solid var(--lavender-border);
-      color: var(--lavender-accent);
       font-size: 0.85rem;
-      font-weight: 800;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
     }
 
     .nav-links {
       display: flex;
       align-items: center;
-      flex-wrap: wrap;
-      gap: 4px;
-    }
-
-    .nav-links a {
-      padding: 7px 12px;
-      border-radius: var(--radius-pill);
-      font-size: 0.875rem;
-      font-weight: 500;
-      color: var(--text-secondary);
-      transition: background-color 0.2s ease, color 0.2s ease;
-    }
-
-    .nav-links a:hover {
-      background-color: var(--lavender-bg);
-      color: var(--text-primary);
-    }
-
-    .nav-links a.nav-cta {
-      background-color: var(--text-primary);
-      color: #FFFFFF;
-      font-weight: 600;
-      margin-left: 4px;
-    }
-
-    .nav-links a.nav-cta:hover {
-      background-color: #374151;
-      color: #FFFFFF;
-    }
-
-    .mobile-toggle {
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 8px 14px;
-      border-radius: var(--radius-pill);
-      background-color: var(--lavender-bg);
-      border: 1px solid var(--lavender-border);
-      color: var(--lavender-accent);
-      font-size: 0.875rem;
-      font-weight: 600;
+      flex-wrap: nowrap;
+      list-style: none;
       gap: 6px;
     }
 
-    @media (max-width: 920px) {
-      .mobile-toggle {
-        display: inline-flex;
-      }
-
-      .nav-links {
-        display: none;
-        width: 100%;
-        flex-direction: column;
-        align-items: stretch;
-        padding-top: 12px;
-        padding-bottom: 8px;
-        border-top: 1px solid var(--border-subtle);
-      }
-
-      .nav-links.is-open {
-        display: flex;
-      }
-
-      .navbar-inner {
-        flex-wrap: wrap;
-      }
-
-      .nav-links a {
-        padding: 10px 14px;
-        border-radius: 12px;
-      }
-
-      .nav-links a.nav-cta {
-        margin-left: 0;
-        text-align: center;
-      }
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text-muted);
+      font-size: 0.875rem;
+      font-weight: 500;
+      padding: 6px 9px;
+      border-radius: 8px;
+      white-space: nowrap;
+      transition: color 0.2s ease, background-color 0.2s ease;
     }
 
-    /* ==========================================================================
-       4. CABECERA (HERO)
-       ========================================================================== */
-    .hero {
-      padding-top: 56px;
-      padding-bottom: 48px;
+    .nav-links a:hover {
+      color: var(--text-main);
+      background-color: var(--pastel-lavender);
     }
 
-    .hero-tag {
+    .nav-cta {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
-      padding: 7px 16px;
+      justify-content: center;
+      text-decoration: none;
+      background-color: var(--accent-dark);
+      color: #ffffff;
+      font-size: 0.875rem;
+      font-weight: 600;
+      padding: 8px 18px;
       border-radius: var(--radius-pill);
-      background-color: var(--mint-bg);
-      border: 1px solid var(--mint-border);
-      color: var(--mint-accent);
-      font-size: 0.85rem;
-      font-weight: 600;
-      margin-bottom: 20px;
-    }
-
-    .hero-dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background-color: var(--mint-accent);
+      white-space: nowrap;
       flex-shrink: 0;
+      transition: background-color 0.2s ease, transform 0.15s ease;
     }
 
-    .hero-title {
-      font-size: clamp(2.25rem, 5vw, 3.4rem);
-      font-weight: 800;
-      letter-spacing: -0.03em;
-      margin-bottom: 12px;
+    .nav-cta:hover {
+      background-color: var(--accent);
+      transform: translateY(-1px);
     }
 
-    .hero-subtitle {
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      font-size: clamp(1.05rem, 2.2vw, 1.35rem);
+    .menu-toggle {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      color: var(--text-main);
+      font-size: 0.875rem;
       font-weight: 600;
-      color: var(--text-secondary);
-      margin-bottom: 26px;
+      padding: 7px 14px;
+      border-radius: var(--radius-pill);
+      cursor: pointer;
+    }
+
+    /* Contenedor principal */
+    .container {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    section {
+      padding: 56px 0;
+    }
+
+    /* Cabecera / Hero */
+    .hero {
+      padding: 64px 0 48px;
     }
 
     .hero-card {
-      background-color: var(--surface-white);
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-card);
-      padding: 28px;
-      box-shadow: var(--shadow-card);
-      font-size: 1.06rem;
-      color: var(--text-primary);
+      background: linear-gradient(135deg, var(--pastel-lavender) 0%, var(--pastel-blue) 55%, var(--pastel-mint) 100%);
+      border: 1px solid var(--border-soft);
+      border-radius: 28px;
+      padding: 48px;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .hero-tag {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.85);
+      border: 1px solid var(--border-soft);
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: var(--radius-pill);
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.1rem, 4vw, 3rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      margin-bottom: 10px;
+      color: var(--text-main);
+    }
+
+    .hero-subtitle {
+      font-size: clamp(1.05rem, 2vw, 1.22rem);
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 20px;
+    }
+
+    .hero-desc {
+      max-width: 780px;
+      color: var(--text-main);
+      font-size: 1.03rem;
       margin-bottom: 28px;
     }
 
@@ -325,284 +229,166 @@
       align-items: center;
       justify-content: center;
       gap: 8px;
-      padding: 12px 22px;
+      padding: 11px 22px;
       border-radius: var(--radius-pill);
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      font-size: 0.95rem;
+      font-size: 0.94rem;
       font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
       border: 1px solid transparent;
-      transition: transform 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease;
-    }
-
-    .btn:hover {
-      transform: translateY(-1px);
+      transition: all 0.2s ease;
     }
 
     .btn-primary {
-      background-color: var(--text-primary);
-      color: #FFFFFF;
-      box-shadow: var(--shadow-card);
+      background-color: var(--accent-dark);
+      color: #ffffff;
     }
 
     .btn-primary:hover {
-      background-color: #374151;
+      background-color: var(--accent);
+      transform: translateY(-1px);
     }
 
-    .btn-sky {
-      background-color: var(--sky-bg);
-      border-color: var(--sky-border);
-      color: var(--sky-accent);
+    .btn-secondary {
+      background-color: rgba(255, 255, 255, 0.9);
+      color: var(--text-main);
+      border-color: var(--border-soft);
     }
 
-    .btn-sky:hover {
-      background-color: #E0EFFB;
+    .btn-secondary:hover {
+      background-color: #ffffff;
+      border-color: var(--accent);
+      color: var(--accent);
     }
 
-    .btn-lavender {
-      background-color: var(--lavender-bg);
-      border-color: var(--lavender-border);
-      color: var(--lavender-accent);
+    /* Encabezados de sección */
+    .section-header {
+      margin-bottom: 28px;
     }
 
-    .btn-lavender:hover {
-      background-color: #EAE2FA;
+    .section-eyebrow {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 6px;
     }
 
-    /* ==========================================================================
-       5. TARJETAS Y CUADRÍCULAS GENERALES
-       ========================================================================== */
-    .grid-cards {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 20px;
+    .section-title {
+      font-size: clamp(1.55rem, 3vw, 2rem);
+      font-weight: 750;
+      letter-spacing: -0.015em;
+      color: var(--text-main);
     }
 
-    .grid-two-cols {
+    .section-lead {
+      color: var(--text-muted);
+      margin-top: 8px;
+      max-width: 740px;
+    }
+
+    /* Tarjetas generales */
+    .card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: var(--shadow-soft);
+      overflow-wrap: break-word;
+    }
+
+    .card-lavender { background-color: var(--pastel-lavender); }
+    .card-mint { background-color: var(--pastel-mint); }
+    .card-blue { background-color: var(--pastel-blue); }
+    .card-peach { background-color: var(--pastel-peach); }
+
+    .about-card p + p {
+      margin-top: 16px;
+    }
+
+    /* Cuadrículas */
+    .grid-2 {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 20px;
     }
 
-    @media (max-width: 700px) {
-      .grid-cards,
-      .grid-two-cols {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    .card {
-      background-color: var(--surface-white);
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-card);
-      padding: 24px;
-      box-shadow: var(--shadow-card);
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
-    }
-
-    .card:hover {
-      box-shadow: var(--shadow-card-hover);
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
     }
 
     .card h3 {
       font-size: 1.12rem;
       font-weight: 700;
       margin-bottom: 10px;
+      color: var(--text-main);
     }
 
     .card p {
+      color: var(--text-muted);
       font-size: 0.96rem;
-      color: var(--text-secondary);
     }
 
-    /* Variantes de acento pastel para tarjetas */
-    .card-mint {
-      border-top: 4px solid var(--mint-accent);
-      border-color: var(--mint-border);
-    }
-
-    .card-lavender {
-      border-top: 4px solid var(--lavender-accent);
-      border-color: var(--lavender-border);
-    }
-
-    .card-sky {
-      border-top: 4px solid var(--sky-accent);
-      border-color: var(--sky-border);
-    }
-
-    .card-peach {
-      border-top: 4px solid var(--peach-accent);
-      border-color: var(--peach-border);
-    }
-
-    .pill-badge {
-      display: inline-block;
-      padding: 4px 12px;
-      border-radius: var(--radius-pill);
-      font-size: 0.78rem;
-      font-weight: 700;
-      margin-bottom: 12px;
-    }
-
-    .badge-mint {
-      background-color: var(--mint-bg);
-      color: var(--mint-accent);
-      border: 1px solid var(--mint-border);
-    }
-
-    .badge-lavender {
-      background-color: var(--lavender-bg);
-      color: var(--lavender-accent);
-      border: 1px solid var(--lavender-border);
-    }
-
-    .badge-sky {
-      background-color: var(--sky-bg);
-      color: var(--sky-accent);
-      border: 1px solid var(--sky-border);
-    }
-
-    .badge-peach {
-      background-color: var(--peach-bg);
-      color: var(--peach-accent);
-      border: 1px solid var(--peach-border);
-    }
-
-    /* ==========================================================================
-       6. SECCIÓN QUIÉN SOY Y BLOQUES DESTACADOS
-       ========================================================================== */
-    .panel-sky {
-      background-color: var(--sky-bg);
-      border: 1px solid var(--sky-border);
-      border-radius: var(--radius-card);
-      padding: 32px;
-      box-shadow: var(--shadow-card);
-    }
-
-    .panel-sky p + p {
-      margin-top: 16px;
-    }
-
-    .panel-mint {
-      background-color: var(--mint-bg);
-      border: 1px solid var(--mint-border);
-      border-radius: var(--radius-card);
-      padding: 32px;
-      box-shadow: var(--shadow-card);
-    }
-
-    .panel-peach {
-      background-color: var(--peach-bg);
-      border: 1px solid var(--peach-border);
-      border-radius: var(--radius-card);
-      padding: 32px;
-      box-shadow: var(--shadow-card);
-    }
-
-    .panel-peach p + p {
-      margin-top: 16px;
-    }
-
-    .role-item {
-      background-color: var(--surface-white);
-      border: 1px solid var(--mint-border);
-      border-radius: 14px;
-      padding: 18px 20px;
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      font-weight: 700;
-      font-size: 1rem;
-      color: var(--text-primary);
-      box-shadow: var(--shadow-card);
-    }
-
-    .role-check {
-      width: 28px;
-      height: 28px;
-      border-radius: 50%;
-      background-color: var(--mint-bg);
-      color: var(--mint-accent);
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 800;
-      flex-shrink: 0;
-    }
-
-    /* ==========================================================================
-       7. EXPERIENCIA PROFESIONAL
-       ========================================================================== */
+    /* Experiencia */
     .exp-stack {
       display: flex;
       flex-direction: column;
       gap: 20px;
     }
 
-    .exp-header {
+    .exp-top {
       display: flex;
       flex-wrap: wrap;
-      align-items: center;
       justify-content: space-between;
-      gap: 12px;
-      margin-bottom: 14px;
+      align-items: baseline;
+      gap: 8px;
+      margin-bottom: 6px;
     }
 
-    .exp-header h3 {
-      margin-bottom: 0;
-      font-size: 1.2rem;
+    .exp-org {
+      font-weight: 600;
+      color: var(--accent);
+      font-size: 0.95rem;
+      margin-bottom: 12px;
     }
 
-    .exp-duration {
-      padding: 5px 14px;
+    .badge-period {
+      display: inline-block;
+      background-color: var(--pastel-lavender);
+      color: var(--accent);
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 4px 12px;
       border-radius: var(--radius-pill);
-      font-size: 0.85rem;
-      font-weight: 700;
-      white-space: nowrap;
     }
 
-    .exp-summary {
-      color: var(--text-primary) !important;
-      font-weight: 500;
-      margin-bottom: 16px;
-    }
-
-    .bullet-list {
+    .clean-list {
+      list-style: none;
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      gap: 8px;
     }
 
-    .bullet-list li {
+    .clean-list li {
       position: relative;
       padding-left: 18px;
+      color: var(--text-muted);
       font-size: 0.95rem;
-      color: var(--text-secondary);
     }
 
-    .bullet-list li::before {
-      content: "";
+    .clean-list li::before {
+      content: "•";
       position: absolute;
       left: 0;
-      top: 0.62em;
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background-color: var(--lavender-accent);
+      color: var(--accent);
+      font-weight: 700;
     }
 
-    .bullet-list.mint-dots li::before {
-      background-color: var(--mint-accent);
-    }
-
-    .bullet-list.sky-dots li::before {
-      background-color: var(--sky-accent);
-    }
-
-    /* ==========================================================================
-       8. CASOS RESUELTOS Y FILTROS INTERACTIVOS
-       ========================================================================== */
+    /* Filtros de Casos Resueltos */
     .filter-bar {
       display: flex;
       flex-wrap: wrap;
@@ -611,349 +397,307 @@
     }
 
     .filter-btn {
-      padding: 9px 18px;
-      border-radius: var(--radius-pill);
-      background-color: var(--surface-white);
-      border: 1px solid var(--border-subtle);
-      color: var(--text-secondary);
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      color: var(--text-muted);
       font-size: 0.88rem;
       font-weight: 600;
+      padding: 8px 16px;
+      border-radius: var(--radius-pill);
+      cursor: pointer;
       transition: all 0.2s ease;
     }
 
     .filter-btn:hover {
-      border-color: var(--lavender-accent);
-      color: var(--text-primary);
+      border-color: var(--accent);
+      color: var(--accent);
     }
 
-    .filter-btn.is-active {
-      background-color: var(--text-primary);
-      border-color: var(--text-primary);
-      color: #FFFFFF;
+    .filter-btn.active {
+      background-color: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
     }
 
     .case-card {
-      transition: opacity 0.25s ease, transform 0.25s ease, box-shadow 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
     }
 
-    .case-card.is-hidden {
+    .case-card.hidden {
       display: none;
     }
 
-    /* ==========================================================================
-       9. PUBLICACIONES, FORMACIÓN Y CONTACTO
-       ========================================================================== */
-    .pub-stack {
+    .case-tag {
+      align-self: flex-start;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 4px 11px;
+      border-radius: var(--radius-pill);
+      background-color: var(--pastel-blue);
+      color: #2f557f;
+    }
+
+    .case-tag.micro {
+      background-color: var(--pastel-mint);
+      color: #265c47;
+    }
+
+    .case-tag.mol {
+      background-color: var(--pastel-lavender);
+      color: var(--accent);
+    }
+
+    /* Publicaciones y Formación */
+    .pub-year {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--pastel-lavender);
+      padding: 3px 10px;
+      border-radius: var(--radius-pill);
+      margin-bottom: 10px;
+    }
+
+    .pill-group {
       display: flex;
-      flex-direction: column;
-      gap: 20px;
-      margin-top: 24px;
-    }
-
-    .pub-box-lavender {
-      background-color: var(--lavender-bg);
-      border: 1px solid var(--lavender-border);
-      border-radius: var(--radius-card);
-      padding: 24px;
-    }
-
-    .pub-item-white {
-      background-color: var(--surface-white);
-      border: 1px solid var(--lavender-border);
-      border-radius: 12px;
-      padding: 18px 20px;
+      flex-wrap: wrap;
+      gap: 8px;
       margin-top: 12px;
     }
 
-    .pub-title {
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      font-weight: 700;
-      font-size: 1.02rem;
-      color: var(--text-primary);
-      margin-bottom: 6px;
-    }
-
-    .pub-meta {
-      font-size: 0.92rem;
-      color: var(--text-secondary);
-    }
-
-    .pub-meta a {
-      color: var(--lavender-accent);
-      font-weight: 600;
-      text-decoration: underline;
-    }
-
-    .manuscript-list {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      margin-top: 14px;
-    }
-
-    .manuscript-item {
-      background-color: var(--bg-cream);
-      border: 1px solid var(--border-subtle);
-      border-radius: 12px;
-      padding: 14px 18px;
-      font-size: 0.95rem;
-      color: var(--text-primary);
-    }
-
-    .lang-list {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      margin-top: 8px;
-    }
-
-    .lang-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 10px 14px;
-      border-radius: 12px;
-      background-color: var(--lavender-bg);
-      border: 1px solid var(--lavender-border);
-      font-size: 0.95rem;
-    }
-
-    .lang-level {
-      background-color: var(--surface-white);
-      color: var(--lavender-accent);
-      font-weight: 700;
-      font-size: 0.8rem;
-      padding: 3px 10px;
+    .skill-pill {
+      background: var(--bg-page);
+      border: 1px solid var(--border-soft);
+      color: var(--text-main);
+      font-size: 0.85rem;
+      font-weight: 500;
+      padding: 6px 13px;
       border-radius: var(--radius-pill);
     }
 
-    .contact-panel {
-      background-color: var(--surface-white);
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-card);
-      padding: 32px;
-      box-shadow: var(--shadow-card);
+    /* Contacto */
+    .contact-card {
+      background: linear-gradient(135deg, var(--pastel-peach) 0%, var(--pastel-lavender) 100%);
+      border: 1px solid var(--border-soft);
+      border-radius: 24px;
+      padding: 40px;
+      text-align: center;
     }
 
-    .contact-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 20px;
-      margin-top: 24px;
+    .contact-card h2 {
+      font-size: clamp(1.5rem, 3vw, 1.9rem);
+      margin-bottom: 12px;
     }
 
-    @media (max-width: 700px) {
-      .contact-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .panel-sky,
-      .panel-mint,
-      .panel-peach,
-      .contact-panel,
-      .hero-card {
-        padding: 22px;
-      }
-    }
-
-    .contact-card-lavender {
-      background-color: var(--lavender-bg);
-      border: 1px solid var(--lavender-border);
-      border-radius: 14px;
-      padding: 22px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 16px;
-    }
-
-    .contact-card-sky {
-      background-color: var(--sky-bg);
-      border: 1px solid var(--sky-border);
-      border-radius: 14px;
-      padding: 22px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 16px;
-    }
-
-    .contact-label {
-      display: block;
-      font-size: 0.78rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      margin-bottom: 4px;
-    }
-
-    .contact-value {
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      font-size: 1.05rem;
-      font-weight: 700;
-      color: var(--text-primary);
-      word-break: break-word;
+    .contact-card p {
+      max-width: 640px;
+      margin: 0 auto 24px;
+      color: var(--text-main);
     }
 
     .contact-actions {
       display: flex;
       flex-wrap: wrap;
-      gap: 10px;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 16px;
     }
 
-    .btn-sm {
-      padding: 9px 16px;
-      font-size: 0.85rem;
+    .contact-meta {
+      font-size: 0.88rem;
+      color: var(--text-muted);
     }
 
-    .btn-white {
-      background-color: var(--surface-white);
-      border: 1px solid var(--border-subtle);
-      color: var(--text-primary);
-    }
-
-    .btn-white:hover {
-      background-color: var(--bg-cream);
-    }
-
-    /* ==========================================================================
-       10. PIE DE PÁGINA Y NOTIFICACIÓN TOAST
-       ========================================================================== */
-    .footer {
-      border-top: 1px solid var(--border-subtle);
-      padding: 28px 0;
+    footer {
       text-align: center;
-      font-size: 0.9rem;
-      color: var(--text-secondary);
+      padding: 28px 24px 44px;
+      color: var(--text-muted);
+      font-size: 0.86rem;
+      border-top: 1px solid var(--border-soft);
     }
 
-    .toast {
-      position: fixed;
-      bottom: 24px;
-      right: 24px;
-      z-index: 200;
-      background-color: var(--text-primary);
-      color: #FFFFFF;
-      padding: 12px 20px;
-      border-radius: 14px;
-      font-size: 0.9rem;
-      font-weight: 500;
-      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.18);
-      opacity: 0;
-      transform: translateY(10px);
-      pointer-events: none;
-      transition: opacity 0.25s ease, transform 0.25s ease;
-    }
-
-    .toast.is-visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    /* ==========================================================================
-       11. ESTILOS DE IMPRESIÓN (@media print)
-       ========================================================================== */
-    @media print {
-      body {
-        background-color: #FFFFFF;
-        color: #111827;
-        font-size: 11pt;
+    /* Responsive para pantallas medianas y móviles */
+    @media (max-width: 1060px) {
+      .menu-toggle {
+        display: inline-flex;
       }
 
-      .navbar,
-      .filter-bar,
+      .nav-container {
+        position: relative;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 16px;
+        right: 16px;
+        background-color: var(--bg-card);
+        border: 1px solid var(--border-soft);
+        border-radius: var(--radius-md);
+        box-shadow: 0 12px 30px rgba(30, 36, 48, 0.1);
+        padding: 12px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 4px;
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .nav-links a {
+        padding: 10px 14px;
+        font-size: 0.95rem;
+      }
+    }
+
+    @media (max-width: 768px) {
+      section {
+        padding: 40px 0;
+      }
+
+      .hero {
+        padding: 36px 0 32px;
+      }
+
+      .hero-card {
+        padding: 28px 22px;
+        border-radius: 22px;
+      }
+
+      .grid-2,
+      .grid-3 {
+        grid-template-columns: 1fr;
+      }
+
+      .card {
+        padding: 22px 20px;
+      }
+
+      .contact-card {
+        padding: 28px 20px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .nav-container {
+        padding: 10px 16px;
+      }
+
+      .container {
+        padding: 0 16px;
+      }
+
       .hero-actions,
-      .contact-actions,
-      .toast {
+      .contact-actions {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .btn {
+        width: 100%;
+      }
+    }
+
+    /* Estilos de impresión */
+    @media print {
+      .site-header,
+      .hero-actions,
+      .filter-bar,
+      .contact-actions {
         display: none !important;
       }
 
-      section[id] {
-        padding: 18px 0;
-        scroll-margin-top: 0;
+      body {
+        background: #ffffff;
+        font-size: 11pt;
       }
 
-      .card,
+      section {
+        padding: 18px 0;
+      }
+
       .hero-card,
-      .panel-sky,
-      .panel-mint,
-      .panel-peach,
-      .contact-panel {
-        box-shadow: none !important;
+      .card,
+      .contact-card {
+        box-shadow: none;
+        border: 1px solid #d5d5d5;
         break-inside: avoid;
       }
 
-      .case-card.is-hidden {
-        display: block !important;
+      .case-card.hidden {
+        display: flex !important;
       }
     }
   </style>
 </head>
 <body>
 
-  <!-- BARRA DE NAVEGACIÓN -->
-  <header class="navbar">
-    <div class="container navbar-inner">
+  <!-- Barra de navegación -->
+  <header class="site-header">
+    <div class="nav-container">
       <a href="#inicio" class="brand">
         <span class="brand-badge">JG</span>
         <span>Jimena Gaido</span>
       </a>
 
-      <button type="button" id="mobile-toggle" class="mobile-toggle" aria-expanded="false" aria-controls="nav-links">
-        Menú
-      </button>
+      <div class="nav-right">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#quien-soy">Quién soy</a></li>
+          <li><a href="#que-aporto">Qué aporto</a></li>
+          <li><a href="#puestos">Puestos</a></li>
+          <li><a href="#experiencia">Experiencia</a></li>
+          <li><a href="#casos">Casos resueltos</a></li>
+          <li><a href="#publicaciones">Publicaciones</a></li>
+          <li><a href="#formacion">Formación</a></li>
+          <li><a href="#hobbies">Hobbies</a></li>
+        </ul>
 
-      <nav id="nav-links" class="nav-links" aria-label="Navegación principal">
-        <a href="#quien-soy">Quién soy</a>
-        <a href="#que-aporto">Qué aporto</a>
-        <a href="#puestos">Puestos</a>
-        <a href="#experiencia">Experiencia</a>
-        <a href="#casos">Casos resueltos</a>
-        <a href="#publicaciones">Publicaciones</a>
-        <a href="#formacion">Formación</a>
-        <a href="#hobbies">Hobbies</a>
         <a href="#contacto" class="nav-cta">Contacto</a>
-      </nav>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks">
+          Menú
+        </button>
+      </div>
     </div>
   </header>
 
-  <main>
-    <!-- CABECERA (HERO) -->
-    <section id="inicio" class="hero">
+  <main id="inicio">
+    <!-- Cabecera principal -->
+    <section class="hero">
       <div class="container">
-        <div class="hero-tag">
-          <span class="hero-dot"></span>
-          <span>Valencia, España · Equivalencia oficial a Máster (MICIU)</span>
-        </div>
-
-        <h1 class="hero-title">Jimena Gaido</h1>
-        <p class="hero-subtitle">Biotecnóloga | Analista de Laboratorio QC / I+D | Microbiología y Biología Molecular</p>
-
         <div class="hero-card">
-          <p>
+          <span class="hero-tag">Valencia, España · Equivalencia oficial a Máster (MICIU)</span>
+          <h1>Jimena Gaido</h1>
+          <p class="hero-subtitle">Biotecnóloga | Analista de Laboratorio QC / I+D | Microbiología y Biología Molecular</p>
+          <p class="hero-desc">
             Soy biotecnóloga con más de 5 años de experiencia en laboratorios de microbiología y biología molecular. Establecida en Valencia, busco aportar mi experiencia experimental, criterio analítico y formación en normativas de calidad (GMP, GLP, ISO/IEC 17025) en equipos de Control de Calidad o I+D dentro de las industrias cosmética o farmacéutica.
           </p>
-        </div>
-
-        <div class="hero-actions">
-          <a href="#contacto" class="btn btn-primary">Contactar</a>
-          <a href="https://www.linkedin.com/in/jimenagaido" target="_blank" rel="noopener" class="btn btn-sky">LinkedIn</a>
-          <button type="button" class="btn btn-lavender js-copy-email" data-email="gaidojimenad@gmail.com">Copiar email</button>
+          <div class="hero-actions">
+            <a href="#contacto" class="btn btn-primary">Contactar</a>
+            <a href="https://www.linkedin.com/in/jimenagaido" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn</a>
+            <button type="button" class="btn btn-secondary copy-email-btn" data-email="jimenagaido@gmail.com">
+              Copiar email
+            </button>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- SECCIÓN 1: QUIÉN SOY -->
+    <!-- 1. Quién soy -->
     <section id="quien-soy">
       <div class="container">
         <div class="section-header">
-          <span class="section-eyebrow badge-sky">Perfil profesional</span>
+          <span class="section-eyebrow">Perfil</span>
           <h2 class="section-title">Quién soy</h2>
         </div>
-
-        <div class="panel-sky">
+        <div class="card about-card">
           <p>
-            Soy licenciada en Biotecnología y mi trayectoria siempre estuvo ligada al trabajo experimental: identificar qué ocurre en una muestra, ajustar protocolos y garantizar la trazabilidad de cada ensayo. A lo largo de más de 5 años en microbiología y biología molecular, desarrollé autonomía técnica para resolver problemas en el laboratorio, estandarizar procedimientos y asegurar la reproducibilidad de los resultados.
+            Soy licenciada en Biotecnología y mi trayectoria siempre estuvo ligada al trabajo en el laboratorio: entender qué ocurre en una muestra, ajustar protocolos y sostener la trazabilidad de cada ensayo. Durante más de 5 años investigué microorganismos y biología molecular, una etapa en la que puse a punto métodos analíticos, diagnostiqué y corregí fallos técnicos y ordené flujos de trabajo para obtener datos reproducibles.
           </p>
           <p>
             Actualmente atravieso una etapa de transición profesional tras haberme establecido en Valencia, donde busco dar el paso hacia la industria. Mi objetivo es incorporarme a equipos de Control de Calidad o I+D del sector cosmético o farmacéutico, aportando criterio analítico para resolver problemas en el laboratorio y formación en normativas de calidad en entornos productivos reales.
@@ -962,504 +706,11 @@
       </div>
     </section>
 
-    <!-- SECCIÓN 2: QUÉ APORTO -->
+    <!-- 2. Qué aporto -->
     <section id="que-aporto">
       <div class="container">
         <div class="section-header">
-          <span class="section-eyebrow badge-lavender">Competencias clave</span>
+          <span class="section-eyebrow">Competencias técnicas</span>
           <h2 class="section-title">Qué aporto</h2>
         </div>
-
-        <div class="grid-cards">
-          <article class="card card-mint">
-            <span class="pill-badge badge-mint">Microbiología</span>
-            <h3>Microbiología aplicada</h3>
-            <p>
-              Manejo práctico de técnicas de cultivo y control microbiológico: siembra en placa, recuentos (UFC y NMP de microorganismos aerobios, hongos y coliformes), filtración por membrana, tinción de Gram, caracterización bioquímica, preparación de stocks glicerinados y gestión del cepario (bacteriano y fúngico) en condiciones de esterilidad.
-            </p>
-          </article>
-
-          <article class="card card-lavender">
-            <span class="pill-badge badge-lavender">Biología Molecular</span>
-            <h3>Biología molecular y análisis instrumental</h3>
-            <p>
-              Experiencia en extracción y control de integridad de ADN y ARN, PCR y RT-qPCR (diseño de primers, controles y curvas de <em>melting</em>), electroforesis en gel, espectrofotometría UV-Vis y conductimetría.
-            </p>
-          </article>
-
-          <article class="card card-peach">
-            <span class="pill-badge badge-peach">Operaciones</span>
-            <h3>Gestión de laboratorio y formación</h3>
-            <p>
-              Control de stock e inventario de insumos y reactivos, participación en el mantenimiento y calibración de equipos clave (como el termociclador de PCR en tiempo real y la cabina de flujo laminar) y formación de estudiantes en prácticas.
-            </p>
-          </article>
-
-          <article class="card card-sky">
-            <span class="pill-badge badge-sky">Calidad y Normativa</span>
-            <h3>Formación en calidad e integridad de datos</h3>
-            <p>
-              Capacitación específica en normativas GMP (BPF), GLP (BPL), ISO/IEC 17025 y principios ALCOA++, con foco en la trazabilidad, la documentación ordenada y la reproducibilidad de los ensayos.
-            </p>
-          </article>
-
-          <article class="card card-mint">
-            <span class="pill-badge badge-mint">Datos y Reporte</span>
-            <h3>Análisis de datos y comunicación técnica</h3>
-            <p>
-              Interpretación estadística de resultados experimentales, redacción de informes técnicos claros y comunicación de conceptos científicos de forma accesible para equipos multidisciplinares.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECCIÓN 3: PUESTOS QUE ME INTERESAN -->
-    <section id="puestos">
-      <div class="container">
-        <div class="panel-mint">
-          <div class="section-header">
-            <span class="section-eyebrow badge-mint" style="background-color: #FFFFFF;">Objetivo en Valencia</span>
-            <h2 class="section-title">Puestos que me interesan</h2>
-            <p class="section-subtitle">
-              Busco incorporarme a laboratorios de la industria cosmética o farmacéutica en Valencia y alrededores, en posiciones como:
-            </p>
-          </div>
-
-          <div class="grid-two-cols">
-            <div class="role-item">
-              <span class="role-check">✓</span>
-              <span>Analista de Control de Calidad (QC)</span>
-            </div>
-            <div class="role-item">
-              <span class="role-check">✓</span>
-              <span>Analista de Microbiología</span>
-            </div>
-            <div class="role-item">
-              <span class="role-check">✓</span>
-              <span>Técnica / Analista de I+D</span>
-            </div>
-            <div class="role-item">
-              <span class="role-check">✓</span>
-              <span>Técnica / Analista de Garantía de Calidad (QA)</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECCIÓN 4: MI EXPERIENCIA -->
-    <section id="experiencia">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-eyebrow badge-peach">Trayectoria</span>
-          <h2 class="section-title">Mi experiencia</h2>
-        </div>
-
-        <div class="exp-stack">
-          <!-- Experiencia 1 -->
-          <article class="card card-lavender">
-            <div class="exp-header">
-              <h3>Analista de Laboratorio I+D | CONICET</h3>
-              <span class="exp-duration badge-lavender">4 años y 9 meses</span>
-            </div>
-            <p class="exp-summary">
-              Trabajo diario combinando microbiología y biología molecular, enfocado en análisis rutinarios, puesta a punto de ensayos y cumplimiento de procedimientos normalizados de trabajo (PNT) con control de trazabilidad.
-            </p>
-            <ul class="bullet-list">
-              <li>Ejecución de técnicas microbiológicas en condiciones estériles: siembra en placa, recuento de UFC, screening de cepas, mantenimiento de colecciones microbianas y preparación de medios de cultivo, reactivos y soluciones según PNT.</li>
-              <li>Extracción, purificación y cuantificación de ADN y ARN (alrededor de 40 muestras semanales) mediante NanoDrop y electroforesis, junto con ensayos de PCR y RT-qPCR.</li>
-              <li>Diseño y puesta a punto de ensayos de clonado molecular y fenotipado, colaborando en la planificación de muestreos.</li>
-              <li>Mantenimiento preventivo de rutina, verificación funcional y seguimiento de calibraciones de equipos (termocicladores, cabinas de flujo laminar y autoclaves).</li>
-              <li>Registro y análisis de datos experimentales en Excel, cuidando la trazabilidad de cada muestra.</li>
-              <li>Formación práctica de personal en prácticas en técnicas asépticas, biología molecular y seguimiento de protocolos.</li>
-            </ul>
-          </article>
-
-          <!-- Experiencia 2 -->
-          <article class="card card-mint">
-            <div class="exp-header">
-              <h3>Técnica de Laboratorio de I+D | Facultad de Ciencias Agrarias (UNL)</h3>
-              <span class="exp-duration badge-mint">2 años y 4 meses</span>
-            </div>
-            <p class="exp-summary">
-              Desarrollo y control microbiológico y fisicoquímico de bioinsumos y formulaciones, incluyendo ensayos de eficacia para clientes y socios externos bajo protocolos definidos.
-            </p>
-            <ul class="bullet-list mint-dots">
-              <li>Control fisicoquímico rutinario de muestras de agua, soluciones nutritivas y formulaciones mediante mediciones de pH, conductividad eléctrica (CE) y espectrofotometría UV-Vis.</li>
-              <li>Aislamiento y caracterización de cepas bacterianas (<em>Bacillus</em> spp.) y obtención de metabolitos mediante filtración por membrana.</li>
-              <li>Conservación, catalogación y control de estabilidad de la colección de cepas bacterianas y fúngicas (cepario).</li>
-              <li>Detección de fuentes de contaminación e implementación de medidas correctivas, formando al equipo para reforzar las técnicas asépticas del laboratorio.</li>
-              <li>Registro trazable de datos experimentales y elaboración de informes técnicos de resultados.</li>
-            </ul>
-          </article>
-
-          <!-- Experiencia 3 -->
-          <article class="card card-sky">
-            <div class="exp-header">
-              <h3>Técnica de Laboratorio (Prácticas) | Facultad de Bioquímica y Ciencias Biológicas (UNL)</h3>
-              <span class="exp-duration badge-sky">1 año y 1 mes</span>
-            </div>
-            <p class="exp-summary">
-              Prácticas de laboratorio centradas en el aislamiento, recuento y caracterización de microorganismos ambientales.
-            </p>
-            <ul class="bullet-list sky-dots">
-              <li>Aislamiento y recuento microbiano mediante siembra en placa, Número Más Probable (NMP) y determinación de coliformes totales y termotolerantes.</li>
-              <li>Caracterización morfológica, tintorial (tinciones microbiológicas) y bioquímica de cepas bacterianas.</li>
-              <li>Cultivo y mantenimiento de bacterias aerobias y anaerobias en condiciones asépticas, junto con observación por microscopía óptica.</li>
-              <li>Preparación de medios de cultivo, reactivos y esterilización de material en autoclave siguiendo protocolos de bioseguridad.</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECCIÓN 5: CASOS RESUELTOS EN EL LABORATORIO -->
-    <section id="casos">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-eyebrow badge-mint">Resolución de problemas</span>
-          <h2 class="section-title">Mi trabajo en la práctica: casos que resolví en el laboratorio</h2>
-        </div>
-
-        <!-- Filtros interactivos -->
-        <div class="filter-bar" role="group" aria-label="Filtrar casos por área">
-          <button type="button" class="filter-btn is-active" data-filter="Todos">Todos</button>
-          <button type="button" class="filter-btn" data-filter="Calidad y Aguas">Calidad y Aguas</button>
-          <button type="button" class="filter-btn" data-filter="Microbiología">Microbiología</button>
-          <button type="button" class="filter-btn" data-filter="Biología Molecular">Biología Molecular</button>
-        </div>
-
-        <div class="grid-two-cols" id="cases-grid">
-          <!-- Caso 1 -->
-          <article class="card card-sky case-card" data-category="Calidad y Aguas">
-            <span class="pill-badge badge-sky">Calidad y Aguas</span>
-            <h3>Control de calidad del agua</h3>
-            <p>
-              Al detectar que las plantas de los ensayos no crecían de manera uniforme debido a variaciones en la calidad del agua, implementé un control estricto de su conductividad eléctrica para asegurar condiciones constantes y obtener resultados confiables y reproducibles.
-            </p>
-          </article>
-
-          <!-- Caso 2 -->
-          <article class="card card-sky case-card" data-category="Calidad y Aguas">
-            <span class="pill-badge badge-sky">Calidad y Aguas</span>
-            <h3>Reorganización y trazabilidad del cepario</h3>
-            <p>
-              El cepario no contaba con un registro digital ni con un sistema de codificación: para encontrar una cepa había que leer el nombre anotado en la tapa de cada tubo, lo que resultaba lento, provocaba que los rótulos se borraran y obligaba a mantener el congelador abierto demasiado tiempo. Implementé un inventario en Excel asignando un código único a cada cepa con su ubicación exacta por caja y gradilla, junto con un rotulado claro y resistente. Esto agilizó la búsqueda de muestras, redujo el tiempo de apertura del congelador para cuidar la cadena de frío y aseguró la trazabilidad e integridad del registro de toda la colección.
-            </p>
-          </article>
-
-          <!-- Caso 3 -->
-          <article class="card card-mint case-card" data-category="Microbiología">
-            <span class="pill-badge badge-mint">Microbiología</span>
-            <h3>Control de contaminaciones fúngicas</h3>
-            <p>
-              Ante la aparición de contaminaciones por hongos en los cultivos, abordé el problema como un desvío en las condiciones de esterilidad: revisé las rutinas diarias del laboratorio para detectar posibles focos y reforcé los protocolos de limpieza y desinfección de superficies, equipos y áreas de trabajo. Estas medidas correctivas permitieron frenar las contaminaciones y sostener la esterilidad en los ensayos de rutina.
-            </p>
-          </article>
-
-          <!-- Caso 4 -->
-          <article class="card card-mint case-card" data-category="Microbiología">
-            <span class="pill-badge badge-mint">Microbiología</span>
-            <h3>Puesta a punto de ensayos de actividad antibacteriana</h3>
-            <p>
-              Desarrollé y estandaricé una técnica para evaluar la capacidad antagónica de cepas de <em>Bacillus</em> en estudio frente a bacterias fitopatógenas del género <em>Xanthomonas</em>. Ajusté las condiciones de crecimiento, preparación de inóculos y lectura de resultados hasta obtener un protocolo reproducible para el screening de nuevas cepas.
-            </p>
-          </article>
-
-          <!-- Caso 5 -->
-          <article class="card card-lavender case-card" data-category="Biología Molecular">
-            <span class="pill-badge badge-lavender">Biología Molecular</span>
-            <h3>Diagnóstico y resolución de fallos en PCR</h3>
-            <p>
-              Frente a reacciones de PCR que no amplificaban o daban resultados inconsistentes, apliqué un análisis sistemático evaluando reactivo por reactivo y variable por variable (integridad y concentración del ADN molde, primers, temperatura de hibridación y estado de los componentes de reacción). De este modo logré identificar la causa del problema y restablecer la reproducibilidad de los ensayos.
-            </p>
-          </article>
-
-          <!-- Caso 6 -->
-          <article class="card card-mint case-card" data-category="Microbiología">
-            <span class="pill-badge badge-mint">Microbiología</span>
-            <h3>Puesta a punto de un método de screening para degradación de plásticos</h3>
-            <p>
-              Para identificar microorganismos capaces de degradar polipropileno biorientado a partir de muestras complejas de lixiviados ambientales, fue necesario definir un criterio claro de selección. Puse a punto un método de screening en laboratorio que permitió aislar y evaluar cepas con potencial biodegradativo de forma ordenada y reproducible.
-            </p>
-          </article>
-
-          <!-- Caso 7 -->
-          <article class="card card-lavender case-card" data-category="Biología Molecular">
-            <span class="pill-badge badge-lavender">Biología Molecular</span>
-            <h3>Organización de alto volumen de muestras en biología molecular</h3>
-            <p>
-              Ante el procesamiento semanal de alrededor de 40 muestras para extracción y purificación de ADN y ARN, el riesgo principal era perder trazabilidad o arrastrar muestras de baja calidad a los ensayos posteriores. Estandaricé una rutina de trabajo con controles sistemáticos de concentración e integridad (NanoDrop y electroforesis) y registro ordenado en Excel, logrando sostener los ensayos de PCR y RT-qPCR sin errores de identificación ni repeticiones innecesarias.
-            </p>
-          </article>
-
-          <!-- Caso 8 -->
-          <article class="card card-sky case-card" data-category="Calidad y Aguas">
-            <span class="pill-badge badge-sky">Calidad y Aguas</span>
-            <h3>Incorporación y formación de personal en prácticas</h3>
-            <p>
-              La entrada de estudiantes sin experiencia previa en el laboratorio podía comprometer la esterilidad de los cultivos o el seguimiento de los protocolos. Asumí su formación práctica en técnicas asépticas, preparación de medios, biología molecular y uso correcto de equipos, logrando que ganaran autonomía rápido y trabajaran bajo los estándares del laboratorio.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECCIÓN 6: PUBLICACIONES -->
-    <section id="publicaciones">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-eyebrow badge-lavender">Producción científica</span>
-          <h2 class="section-title">Publicaciones</h2>
-          <p class="section-subtitle">
-            El trabajo en laboratorio me enseñó que los resultados sólidos siempre nacen del esfuerzo compartido. A lo largo de mi trayectoria participé en proyectos colaborativos junto a equipos multidisciplinares, aportando en el diseño experimental, la ejecución de ensayos, el análisis de datos y la revisión crítica de cada trabajo.
-          </p>
-        </div>
-
-        <div class="pub-stack">
-          <div class="pub-box-lavender">
-            <span class="pill-badge badge-lavender" style="background-color: #FFFFFF;">Publicación científica (2025)</span>
-            <div class="pub-item-white">
-              <p class="pub-title">
-                <em>Genomically-selected antifungal Bacillaceae strains improve wheat yield and baking quality</em>
-              </p>
-              <p class="pub-meta">
-                Coautora | <em>Applied Microbiology and Biotechnology</em> (2025) | DOI: <a href="https://doi.org/10.1007/s00253-025-13544-9" target="_blank" rel="noopener">10.1007/s00253-025-13544-9</a>
-              </p>
-            </div>
-          </div>
-
-          <div class="card">
-            <span class="pill-badge badge-sky">Manuscritos enviados recientemente</span>
-            <ul class="manuscript-list">
-              <li class="manuscript-item">
-                <em>Vernalization-independent modulate flowering by BdPAP2 under lighting and temperature cues in Brachypodium distachyon</em>
-              </li>
-              <li class="manuscript-item">
-                <em>The expression of soybean transcription factor GmHDZ32 in Arabidopsis thaliana increases drought tolerance and biomass production</em>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECCIÓN 7: FORMACIÓN -->
-    <section id="formacion">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-eyebrow badge-sky">Estudios y certificaciones</span>
-          <h2 class="section-title">Formación</h2>
-        </div>
-
-        <div class="grid-cards">
-          <article class="card card-sky">
-            <span class="pill-badge badge-sky">Titulación universitaria</span>
-            <h3>Formación académica</h3>
-            <p>
-              <strong>Licenciatura en Biotecnología</strong>, Universidad Nacional del Litoral (UNL). Título con equivalencia oficial a nivel de Máster en España, reconocida por el Ministerio de Ciencia, Innovación y Universidades (MICIU).
-            </p>
-          </article>
-
-          <article class="card card-mint">
-            <span class="pill-badge badge-mint">Calidad y Gestión</span>
-            <h3>Certificaciones y formación complementaria</h3>
-            <ul class="bullet-list mint-dots">
-              <li>Aseguramiento de Calidad GMP / BPM y Calidad en la Industria Farmacéutica (GMP, GLP y GHP)</li>
-              <li>Integridad de datos bajo criterios ALCOA++ (cumplimiento GxP)</li>
-              <li>Norma ISO/IEC 17025:2017 (competencia de laboratorios de ensayo y calibración)</li>
-              <li>Análisis de datos en Excel avanzado y gestión de proyectos</li>
-            </ul>
-          </article>
-
-          <article class="card card-lavender">
-            <span class="pill-badge badge-lavender">Comunicación</span>
-            <h3>Idiomas</h3>
-            <div class="lang-list">
-              <div class="lang-row">
-                <span>Español</span>
-                <span class="lang-level">nativo</span>
-              </div>
-              <div class="lang-row">
-                <span>Italiano</span>
-                <span class="lang-level">C1</span>
-              </div>
-              <div class="lang-row">
-                <span>Inglés</span>
-                <span class="lang-level">B2</span>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECCIÓN 8: MIS PASIONES / HOBBIES -->
-    <section id="hobbies">
-      <div class="container">
-        <div class="panel-peach">
-          <div class="section-header">
-            <span class="section-eyebrow badge-peach" style="background-color: #FFFFFF;">Intereses personales</span>
-            <h2 class="section-title">Mis pasiones / hobbies</h2>
-          </div>
-
-          <p>
-            Fuera del laboratorio, mi principal pasión es el mundo de la cosmética y el maquillaje. Me formé en maquillaje y trabajé de forma independiente, una experiencia que despertó todavía más mi curiosidad por lo que hay detrás de cada producto. Desde mi mirada como biotecnóloga, disfruto analizar formulaciones, revisar listas de ingredientes (INCI) y entender cómo interactúan los activos con la piel, además de compartir contenido divulgativo sobre química cosmética.
-          </p>
-          <p>
-            En mi tiempo libre también disfruto mucho de la cocina, salir a patinar y leer, especialmente historias de ficción contemporánea con un enfoque filosófico y reflexivo.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECCIÓN 9: CONTACTO -->
-    <section id="contacto">
-      <div class="container">
-        <div class="contact-panel">
-          <span class="section-eyebrow badge-lavender">Contacto directo</span>
-          <h2 class="section-title">Contacto</h2>
-          <p class="section-subtitle">
-            Si buscas un perfil técnico con experiencia en laboratorio y formación en calidad para sumar a tu equipo, puedes escribirme o conectar conmigo por aquí:
-          </p>
-
-          <div class="contact-grid">
-            <div class="contact-card-lavender">
-              <div>
-                <span class="contact-label" style="color: var(--lavender-accent);">Email</span>
-                <a href="mailto:gaidojimenad@gmail.com" class="contact-value">gaidojimenad@gmail.com</a>
-              </div>
-              <div class="contact-actions">
-                <a href="mailto:gaidojimenad@gmail.com" class="btn btn-primary btn-sm">Enviar correo</a>
-                <button type="button" class="btn btn-white btn-sm js-copy-email" data-email="gaidojimenad@gmail.com">Copiar correo</button>
-              </div>
-            </div>
-
-            <div class="contact-card-sky">
-              <div>
-                <span class="contact-label" style="color: var(--sky-accent);">LinkedIn</span>
-                <a href="https://www.linkedin.com/in/jimenagaido" target="_blank" rel="noopener" class="contact-value">linkedin.com/in/jimenagaido</a>
-              </div>
-              <div class="contact-actions">
-                <a href="https://www.linkedin.com/in/jimenagaido" target="_blank" rel="noopener" class="btn btn-white btn-sm">Abrir perfil en LinkedIn</a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- PIE DE PÁGINA -->
-  <footer class="footer">
-    <div class="container">
-      <p>Jimena Gaido · Valencia, España</p>
-    </div>
-  </footer>
-
-  <!-- NOTIFICACIÓN DE COPIA -->
-  <div id="copy-toast" class="toast" role="status" aria-live="polite">
-    Correo copiado: gaidojimenad@gmail.com
-  </div>
-
-  <script>
-    document.addEventListener('DOMContentLoaded', function () {
-      // 1. Menú móvil responsivo
-      var mobileToggle = document.getElementById('mobile-toggle');
-      var navLinks = document.getElementById('nav-links');
-
-      if (mobileToggle && navLinks) {
-        mobileToggle.addEventListener('click', function () {
-          var isOpen = navLinks.classList.toggle('is-open');
-          mobileToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-        });
-
-        var anchors = navLinks.querySelectorAll('a');
-        anchors.forEach(function (anchor) {
-          anchor.addEventListener('click', function () {
-            navLinks.classList.remove('is-open');
-            mobileToggle.setAttribute('aria-expanded', 'false');
-          });
-        });
-      }
-
-      // 2. Filtro interactivo por categoría en "Casos resueltos"
-      var filterButtons = document.querySelectorAll('.filter-btn');
-      var caseCards = document.querySelectorAll('.case-card');
-
-      filterButtons.forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          var selectedCategory = btn.getAttribute('data-filter');
-
-          filterButtons.forEach(function (item) {
-            item.classList.remove('is-active');
-          });
-          btn.classList.add('is-active');
-
-          caseCards.forEach(function (card) {
-            var cardCategory = card.getAttribute('data-category');
-            if (selectedCategory === 'Todos' || cardCategory === selectedCategory) {
-              card.classList.remove('is-hidden');
-            } else {
-              card.classList.add('is-hidden');
-            }
-          });
-        });
-      });
-
-      // 3. Copiar correo electrónico al portapapeles
-      var copyButtons = document.querySelectorAll('.js-copy-email');
-      var toast = document.getElementById('copy-toast');
-      var toastTimer = null;
-
-      function fallbackCopy(text) {
-        var textArea = document.createElement('textarea');
-        textArea.value = text;
-        textArea.setAttribute('readonly', '');
-        textArea.style.position = 'fixed';
-        textArea.style.left = '-9999px';
-        document.body.appendChild(textArea);
-        textArea.select();
-        var success = false;
-        try {
-          success = document.execCommand('copy');
-        } catch (e) {
-          success = false;
-        }
-        document.body.removeChild(textArea);
-        return success;
-      }
-
-      function showToast(email) {
-        if (!toast) return;
-        toast.textContent = 'Correo copiado: ' + email;
-        toast.classList.add('is-visible');
-        if (toastTimer) {
-          clearTimeout(toastTimer);
-        }
-        toastTimer = setTimeout(function () {
-          toast.classList.remove('is-visible');
-        }, 2800);
-      }
-
-      copyButtons.forEach(function (button) {
-        button.addEventListener('click', function () {
-          var email = button.getAttribute('data-email') || 'gaidojimenad@gmail.com';
-          if (navigator.clipboard && navigator.clipboard.writeText) {
-            navigator.clipboard.writeText(email).then(function () {
-              showToast(email);
-            }).catch(function () {
-              if (fallbackCopy(email)) {
-                showToast(email);
-              }
-            });
-          } else if (fallbackCopy(email)) {
-            showToast(email);
-          }
-        });
-      });
-    });
-  </script>
-</body>
-</html>
+        <div class="grid-2">
