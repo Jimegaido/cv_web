@@ -1,1128 +1,560 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Jimena Gaido | Biotecnóloga · Analista de Laboratorio QC / I+D</title>
-  <meta name="description" content="Portafolio profesional de Jimena Gaido, licenciada en Biotecnología con más de 5 años de experiencia en microbiología, biología molecular y calidad en Valencia, España." />
-  <style>
-    :root {
-      --bg-page: #fdfcfb;
-      --bg-card: #ffffff;
-      --pastel-lavender: #f3effb;
-      --pastel-lavender-strong: #e4dbf8;
-      --pastel-mint: #eef8f4;
-      --pastel-blue: #eef5fc;
-      --pastel-peach: #fdf3ec;
-      --text-main: #1e2430;
-      --text-muted: #525b6c;
-      --accent: #5b4b8a;
-      --accent-hover: #473970;
-      --accent-dark: #1e2430;
-      --border-soft: #e7e3f0;
-      --radius-lg: 20px;
-      --radius-md: 14px;
-      --radius-pill: 999px;
-      --shadow-soft: 0 6px 24px rgba(30, 36, 48, 0.04);
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-      scroll-padding-top: 84px;
-    }
-
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
-      background-color: var(--bg-page);
-      color: var(--text-main);
-      line-height: 1.65;
-      font-size: 16px;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    /* Barra de navegación superior */
-    .site-header {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: rgba(253, 252, 251, 0.92);
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--border-soft);
-    }
-
-    .nav-container {
-      max-width: 1240px;
-      margin: 0 auto;
-      padding: 12px 24px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-    }
-
-    .brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      text-decoration: none;
-      color: var(--text-main);
-      font-weight: 700;
-      font-size: 1.05rem;
-      flex-shrink: 0;
-    }
-
-    .brand-badge {
-      width: 36px;
-      height: 36px;
-      border-radius: 50%;
-      background-color: var(--pastel-lavender);
-      border: 1px solid var(--pastel-lavender-strong);
-      color: var(--accent);
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 0.85rem;
-      font-weight: 700;
-      letter-spacing: 0.02em;
-    }
-
-    .nav-right {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      flex-wrap: nowrap;
-      list-style: none;
-      gap: 6px;
-    }
-
-    .nav-links a {
-      text-decoration: none;
-      color: var(--text-muted);
-      font-size: 0.875rem;
-      font-weight: 500;
-      padding: 6px 9px;
-      border-radius: 8px;
-      white-space: nowrap;
-      transition: color 0.2s ease, background-color 0.2s ease;
-    }
-
-    .nav-links a:hover {
-      color: var(--text-main);
-      background-color: var(--pastel-lavender);
-    }
-
-    .nav-cta {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      text-decoration: none;
-      background-color: var(--accent-dark);
-      color: #ffffff;
-      font-size: 0.875rem;
-      font-weight: 600;
-      padding: 8px 18px;
-      border-radius: var(--radius-pill);
-      white-space: nowrap;
-      flex-shrink: 0;
-      transition: background-color 0.2s ease, transform 0.15s ease;
-    }
-
-    .nav-cta:hover {
-      background-color: var(--accent);
-      transform: translateY(-1px);
-    }
-
-    .menu-toggle {
-      display: none;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-      background: var(--bg-card);
-      border: 1px solid var(--border-soft);
-      color: var(--text-main);
-      font-size: 0.875rem;
-      font-weight: 600;
-      padding: 7px 14px;
-      border-radius: var(--radius-pill);
-      cursor: pointer;
-    }
-
-    /* Contenedor principal */
-    .container {
-      max-width: 1060px;
-      margin: 0 auto;
-      padding: 0 24px;
-    }
-
-    section {
-      padding: 56px 0;
-    }
-
-    /* Cabecera / Hero */
-    .hero {
-      padding: 64px 0 48px;
-    }
-
-    .hero-card {
-      background: linear-gradient(135deg, var(--pastel-lavender) 0%, var(--pastel-blue) 55%, var(--pastel-mint) 100%);
-      border: 1px solid var(--border-soft);
-      border-radius: 28px;
-      padding: 48px;
-      box-shadow: var(--shadow-soft);
-    }
-
-    .hero-tag {
-      display: inline-block;
-      background: rgba(255, 255, 255, 0.85);
-      border: 1px solid var(--border-soft);
-      color: var(--accent);
-      font-size: 0.85rem;
-      font-weight: 600;
-      padding: 6px 14px;
-      border-radius: var(--radius-pill);
-      margin-bottom: 18px;
-    }
-
-    .hero h1 {
-      font-size: clamp(2.1rem, 4vw, 3rem);
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      line-height: 1.15;
-      margin-bottom: 10px;
-      color: var(--text-main);
-    }
-
-    .hero-subtitle {
-      font-size: clamp(1.05rem, 2vw, 1.22rem);
-      font-weight: 600;
-      color: var(--accent);
-      margin-bottom: 20px;
-    }
-
-    .hero-desc {
-      max-width: 780px;
-      color: var(--text-main);
-      font-size: 1.03rem;
-      margin-bottom: 28px;
-    }
-
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      align-items: center;
-    }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 11px 22px;
-      border-radius: var(--radius-pill);
-      font-size: 0.94rem;
-      font-weight: 600;
-      text-decoration: none;
-      cursor: pointer;
-      border: 1px solid transparent;
-      transition: all 0.2s ease;
-    }
-
-    .btn-primary {
-      background-color: var(--accent-dark);
-      color: #ffffff;
-    }
-
-    .btn-primary:hover {
-      background-color: var(--accent);
-      transform: translateY(-1px);
-    }
-
-    .btn-secondary {
-      background-color: rgba(255, 255, 255, 0.9);
-      color: var(--text-main);
-      border-color: var(--border-soft);
-    }
-
-    .btn-secondary:hover {
-      background-color: #ffffff;
-      border-color: var(--accent);
-      color: var(--accent);
-    }
-
-    /* Encabezados de sección */
-    .section-header {
-      margin-bottom: 28px;
-    }
-
-    .section-eyebrow {
-      display: inline-block;
-      font-size: 0.8rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--accent);
-      margin-bottom: 6px;
-    }
-
-    .section-title {
-      font-size: clamp(1.55rem, 3vw, 2rem);
-      font-weight: 750;
-      letter-spacing: -0.015em;
-      color: var(--text-main);
-    }
-
-    .section-lead {
-      color: var(--text-muted);
-      margin-top: 8px;
-      max-width: 740px;
-    }
-
-    /* Tarjetas generales */
-    .card {
-      background-color: var(--bg-card);
-      border: 1px solid var(--border-soft);
-      border-radius: var(--radius-lg);
-      padding: 28px;
-      box-shadow: var(--shadow-soft);
-      overflow-wrap: break-word;
-    }
-
-    .card-lavender { background-color: var(--pastel-lavender); }
-    .card-mint { background-color: var(--pastel-mint); }
-    .card-blue { background-color: var(--pastel-blue); }
-    .card-peach { background-color: var(--pastel-peach); }
-
-    .about-card p + p {
-      margin-top: 16px;
-    }
-
-    /* Cuadrículas */
-    .grid-2 {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 20px;
-    }
-
-    .grid-3 {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 20px;
-    }
-
-    .card h3 {
-      font-size: 1.12rem;
-      font-weight: 700;
-      margin-bottom: 10px;
-      color: var(--text-main);
-    }
-
-    .card p {
-      color: var(--text-muted);
-      font-size: 0.96rem;
-    }
-
-    /* Experiencia */
-    .exp-stack {
-      display: flex;
-      flex-direction: column;
-      gap: 20px;
-    }
-
-    .exp-top {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 8px;
-      margin-bottom: 6px;
-    }
-
-    .exp-org {
-      font-weight: 600;
-      color: var(--accent);
-      font-size: 0.95rem;
-      margin-bottom: 12px;
-    }
-
-    .badge-period {
-      display: inline-block;
-      background-color: var(--pastel-lavender);
-      color: var(--accent);
-      font-size: 0.82rem;
-      font-weight: 600;
-      padding: 4px 12px;
-      border-radius: var(--radius-pill);
-    }
-
-    .clean-list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-
-    .clean-list li {
-      position: relative;
-      padding-left: 18px;
-      color: var(--text-muted);
-      font-size: 0.95rem;
-    }
-
-    .clean-list li::before {
-      content: "•";
-      position: absolute;
-      left: 0;
-      color: var(--accent);
-      font-weight: 700;
-    }
-
-    /* Filtros de Casos Resueltos */
-    .filter-bar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 24px;
-    }
-
-    .filter-btn {
-      background-color: var(--bg-card);
-      border: 1px solid var(--border-soft);
-      color: var(--text-muted);
-      font-size: 0.88rem;
-      font-weight: 600;
-      padding: 8px 16px;
-      border-radius: var(--radius-pill);
-      cursor: pointer;
-      transition: all 0.2s ease;
-    }
-
-    .filter-btn:hover {
-      border-color: var(--accent);
-      color: var(--accent);
-    }
-
-    .filter-btn.active {
-      background-color: var(--accent);
-      border-color: var(--accent);
-      color: #ffffff;
-    }
-
-    .case-card {
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 14px;
-    }
-
-    .case-card.hidden {
-      display: none;
-    }
-
-    .case-tag {
-      align-self: flex-start;
-      font-size: 0.78rem;
-      font-weight: 600;
-      padding: 4px 11px;
-      border-radius: var(--radius-pill);
-      background-color: var(--pastel-blue);
-      color: #2f557f;
-    }
-
-    .case-tag.micro {
-      background-color: var(--pastel-mint);
-      color: #265c47;
-    }
-
-    .case-tag.mol {
-      background-color: var(--pastel-lavender);
-      color: var(--accent);
-    }
-
-    /* Publicaciones y Formación */
-    .pub-year {
-      display: inline-block;
-      font-size: 0.8rem;
-      font-weight: 700;
-      color: var(--accent);
-      background: var(--pastel-lavender);
-      padding: 3px 10px;
-      border-radius: var(--radius-pill);
-      margin-bottom: 10px;
-    }
-
-    .pill-group {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-top: 12px;
-    }
-
-    .skill-pill {
-      background: var(--bg-page);
-      border: 1px solid var(--border-soft);
-      color: var(--text-main);
-      font-size: 0.85rem;
-      font-weight: 500;
-      padding: 6px 13px;
-      border-radius: var(--radius-pill);
-    }
-
-    /* Contacto */
-    .contact-card {
-      background: linear-gradient(135deg, var(--pastel-peach) 0%, var(--pastel-lavender) 100%);
-      border: 1px solid var(--border-soft);
-      border-radius: 24px;
-      padding: 40px;
-      text-align: center;
-    }
-
-    .contact-card h2 {
-      font-size: clamp(1.5rem, 3vw, 1.9rem);
-      margin-bottom: 12px;
-    }
-
-    .contact-card p {
-      max-width: 640px;
-      margin: 0 auto 24px;
-      color: var(--text-main);
-    }
-
-    .contact-actions {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 12px;
-      margin-bottom: 16px;
-    }
-
-    .contact-meta {
-      font-size: 0.88rem;
-      color: var(--text-muted);
-    }
-
-    footer {
-      text-align: center;
-      padding: 28px 24px 44px;
-      color: var(--text-muted);
-      font-size: 0.86rem;
-      border-top: 1px solid var(--border-soft);
-    }
-
-    /* Responsive para pantallas medianas y móviles */
-    @media (max-width: 1060px) {
-      .menu-toggle {
-        display: inline-flex;
-      }
-
-      .nav-container {
-        position: relative;
-      }
-
-      .nav-links {
-        display: none;
-        position: absolute;
-        top: 100%;
-        left: 16px;
-        right: 16px;
-        background-color: var(--bg-card);
-        border: 1px solid var(--border-soft);
-        border-radius: var(--radius-md);
-        box-shadow: 0 12px 30px rgba(30, 36, 48, 0.1);
-        padding: 12px;
-        flex-direction: column;
-        align-items: stretch;
-        gap: 4px;
-      }
-
-      .nav-links.open {
-        display: flex;
-      }
-
-      .nav-links a {
-        padding: 10px 14px;
-        font-size: 0.95rem;
-      }
-    }
-
-    @media (max-width: 768px) {
-      section {
-        padding: 40px 0;
-      }
-
-      .hero {
-        padding: 36px 0 32px;
-      }
-
-      .hero-card {
-        padding: 28px 22px;
-        border-radius: 22px;
-      }
-
-      .grid-2,
-      .grid-3 {
-        grid-template-columns: 1fr;
-      }
-
-      .card {
-        padding: 22px 20px;
-      }
-
-      .contact-card {
-        padding: 28px 20px;
-      }
-    }
-
-    @media (max-width: 480px) {
-      .nav-container {
-        padding: 10px 16px;
-      }
-
-      .container {
-        padding: 0 16px;
-      }
-
-      .hero-actions,
-      .contact-actions {
-        flex-direction: column;
-        align-items: stretch;
-      }
-
-      .btn {
-        width: 100%;
-      }
-    }
-
-    /* Estilos de impresión */
-    @media print {
-      .site-header,
-      .hero-actions,
-      .filter-bar,
-      .contact-actions {
-        display: none !important;
-      }
-
-      body {
-        background: #ffffff;
-        font-size: 11pt;
-      }
-
-      section {
-        padding: 18px 0;
-      }
-
-      .hero-card,
-      .card,
-      .contact-card {
-        box-shadow: none;
-        border: 1px solid #d5d5d5;
-        break-inside: avoid;
-      }
-
-      .case-card.hidden {
-        display: flex !important;
-      }
-    }
-  </style>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Jimena Gaido | Biotecnóloga · Analista de Laboratorio QC / I+D</title>
+<meta name="description" content="Portafolio profesional de Jimena Gaido, licenciada en Biotecnología con más de 5 años de experiencia en microbiología, biología molecular y calidad en Valencia, España." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --bg:#faf9f6; --ink:#141821; --muted:#555c6b; --accent:#3b2f63; --accent-2:#2c2249;
+  --soft:#f2eff9; --line:#e2ddea; --card:#fff;
+  --f-head:"Plus Jakarta Sans",system-ui,sans-serif;
+  --f-body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:var(--f-body);background:var(--bg);color:var(--ink);line-height:1.65;font-size:16px;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--f-head);line-height:1.2}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.mono{font-family:var(--f-mono)}
+.container{max-width:1060px;margin:0 auto;padding:0 24px}
+section{padding:64px 0}
+
+/* progreso de lectura */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:200}
+
+/* navegación */
+.site-header{position:sticky;top:0;z-index:100;background:rgba(250,249,246,.93);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{max-width:1240px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;position:relative}
+.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-family:var(--f-head);font-weight:700}
+.brand-badge{width:36px;height:36px;border-radius:8px;background:var(--accent);color:#fff;display:inline-flex;align-items:center;justify-content:center;font-family:var(--f-mono);font-size:.82rem;font-weight:500}
+.nav-right{display:flex;align-items:center;gap:10px}
+.nav-links{display:flex;list-style:none;gap:4px}
+.nav-links a{text-decoration:none;color:var(--muted);font-size:.875rem;font-weight:500;padding:6px 9px;border-radius:8px;white-space:nowrap;transition:color .2s,background .2s}
+.nav-links a:hover{color:var(--accent);background:var(--soft)}
+.nav-cta{text-decoration:none;background:var(--accent);color:#fff;font-size:.875rem;font-weight:600;padding:8px 18px;border-radius:999px;transition:background .2s}
+.nav-cta:hover{background:var(--accent-2)}
+.menu-toggle{display:none;background:var(--card);border:1px solid var(--line);color:var(--ink);font:600 .875rem var(--f-body);padding:7px 14px;border-radius:999px;cursor:pointer}
+
+/* hero */
+.hero{padding:56px 0 40px;background-image:radial-gradient(rgba(59,47,99,.16) 1px,transparent 1px);background-size:22px 22px;background-position:0 0;-webkit-mask-image:none}
+.hero-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(2.4rem,5vw,3.6rem);font-weight:800;letter-spacing:-.03em;margin-bottom:10px}
+.hero-sub{font-family:var(--f-head);font-size:clamp(1.05rem,2vw,1.25rem);font-weight:600;color:var(--accent);margin-bottom:18px}
+.hero-desc{max-width:60ch;margin-bottom:28px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 22px;border-radius:999px;font:600 .94rem var(--f-body);text-decoration:none;cursor:pointer;border:1px solid transparent;transition:background .2s,border-color .2s,color .2s}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:var(--accent-2)}
+.btn-secondary{background:var(--card);color:var(--ink);border-color:var(--line)}
+.btn-secondary:hover{border-color:var(--accent);color:var(--accent)}
+
+.facts{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 10px 30px rgba(59,47,99,.08)}
+.facts-head{display:flex;align-items:center;gap:14px;padding:18px 22px;background:var(--accent);color:#fff}
+.seal{width:64px;height:64px;border-radius:50%;object-fit:cover;border:2px solid rgba(255,255,255,.75);flex-shrink:0}
+.facts-head p{font-size:.88rem;line-height:1.4;opacity:.92}
+.fact{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:15px 22px;border-top:1px solid var(--line)}
+.fact:first-of-type{border-top:0}
+.fact span{color:var(--muted);font-size:.88rem}
+.fact b{font-family:var(--f-mono);font-weight:500;font-size:.88rem;text-align:right}
+
+/* encabezados */
+.section-header{margin-bottom:30px}
+.section-title{font-size:clamp(1.55rem,3vw,2.05rem);font-weight:700;letter-spacing:-.02em}
+.section-lead{color:var(--muted);margin-top:8px;max-width:64ch}
+
+/* tarjetas */
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px;overflow-wrap:break-word}
+.card h3{font-size:1.08rem;font-weight:700;margin-bottom:10px}
+.card p{color:var(--muted);font-size:.96rem}
+.about p+p{margin-top:16px}
+.grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.card.tint{background:var(--soft);border-color:#e4def3}
+.tech{font:inherit;color:inherit}
+
+/* listas editoriales con separadores */
+.rows{border-top:1px solid var(--ink)}
+.row{display:grid;grid-template-columns:56px 1fr 1.3fr;gap:20px;padding:22px 0;border-bottom:1px solid var(--line)}
+.row .n{font-family:var(--f-mono);color:var(--accent);font-size:.9rem;padding-top:3px}
+.row h3{font-size:1.1rem;font-weight:700}
+.row p{color:var(--muted);font-size:.96rem}
+
+/* línea de tiempo */
+.timeline{position:relative;padding-left:34px}
+.timeline::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.tl-item{position:relative;padding-bottom:34px}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{content:"";position:absolute;left:-34px;top:7px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+.tl-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 16px}
+.tl-item h3{font-size:1.1rem;font-weight:700}
+.period{font-family:var(--f-mono);font-size:.8rem;color:var(--accent);background:var(--soft);padding:3px 11px;border-radius:999px;white-space:nowrap}
+.org{color:var(--accent);font-weight:600;font-size:.94rem;margin:4px 0 12px}
+.clean-list{list-style:none;display:flex;flex-direction:column;gap:8px}
+.clean-list li{position:relative;padding-left:18px;color:var(--muted);font-size:.95rem}
+.clean-list li::before{content:"";position:absolute;left:0;top:.7em;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+
+/* casos */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px}
+.filter-btn{background:var(--card);border:1px solid var(--line);color:var(--muted);font:600 .88rem var(--f-body);padding:8px 16px;border-radius:999px;cursor:pointer;transition:all .2s}
+.filter-btn:hover{border-color:var(--accent);color:var(--accent)}
+.filter-btn.active{background:var(--accent);border-color:var(--accent);color:#fff}
+.case-card{display:flex;flex-direction:column;justify-content:space-between;gap:14px;border-left:4px solid var(--line);transition:border-color .25s,box-shadow .25s}
+.case-card:hover{border-left-color:var(--accent);box-shadow:0 8px 24px rgba(59,47,99,.08)}
+.case-card.hidden{display:none}
+.case-tag{align-self:flex-start;font-family:var(--f-mono);font-size:.75rem;padding:3px 11px;border-radius:999px;background:var(--soft);color:var(--accent)}
+.steps{display:grid;grid-template-columns:92px 1fr;gap:12px 14px}
+.steps dt{font-weight:600;color:var(--accent);font-size:.9rem}
+.steps dd{color:var(--muted);font-size:.95rem}
+.case-card.fade{animation:fadeIn .35s ease}
+@keyframes fadeIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+/* publicaciones y formación */
+.pub-year{display:inline-block;font-family:var(--f-mono);font-size:.76rem;color:var(--accent);background:var(--soft);padding:3px 10px;border-radius:999px;margin-bottom:10px}
+.grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card a{color:var(--accent);font-weight:500}
+.pill-group{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.skill-pill{font-family:var(--f-mono);font-size:.78rem;background:var(--soft);color:var(--accent);padding:5px 12px;border-radius:999px}
+
+/* contacto */
+.contact-card{background:var(--accent);color:#fff;border-radius:22px;padding:48px 40px;text-align:center}
+.contact-card h2{font-size:clamp(1.6rem,3vw,2.1rem);margin-bottom:12px}
+.contact-card p{max-width:60ch;margin:0 auto 26px;opacity:.92}
+.contact-card .actions{justify-content:center;margin-bottom:18px}
+.contact-card .btn-primary{background:#fff;color:var(--accent)}
+.contact-card .btn-primary:hover{background:var(--soft)}
+.contact-card .btn-secondary{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
+.contact-card .btn-secondary:hover{border-color:#fff;color:#fff}
+.contact-meta{font-family:var(--f-mono);font-size:.82rem;opacity:.8}
+footer{text-align:center;padding:28px 24px 44px;color:var(--muted);font-size:.86rem;border-top:1px solid var(--line)}
+
+/* animación de entrada: solo en el hero */
+.hero .reveal{opacity:0;transform:translateY(12px);animation:rise .7s ease forwards}
+.hero .facts.reveal{animation-delay:.2s}
+@keyframes rise{to{opacity:1;transform:none}}
+
+@media (max-width:1060px){
+  .menu-toggle{display:inline-flex}
+  .nav-links{display:none;position:absolute;top:100%;left:16px;right:16px;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 12px 30px rgba(20,24,33,.1);padding:12px;flex-direction:column;gap:4px}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:10px 14px;font-size:.95rem}
+}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr;gap:28px}
+  .row{grid-template-columns:40px 1fr;gap:6px 14px}
+  .row p{grid-column:2}
+}
+@media (max-width:768px){
+  section{padding:44px 0}
+  .grid-2,.grid-3{grid-template-columns:1fr}
+  .card{padding:22px 20px}
+  .contact-card{padding:32px 20px}
+}
+@media (max-width:480px){
+  .container{padding:0 16px}
+  .nav{padding:10px 16px}
+  .actions{flex-direction:column;align-items:stretch}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .hero .reveal{opacity:1;transform:none;animation:none}
+  .case-card.fade{animation:none}
+}
+@media print{
+  .site-header,#progress,.actions,.filter-bar{display:none!important}
+  .hero{background:none}
+  .card,.facts{box-shadow:none;break-inside:avoid}
+  .case-card.hidden{display:flex!important}
+  .contact-card{background:#fff;color:var(--ink);border:1px solid var(--line)}
+}
+</style>
 </head>
 <body>
+<div id="progress" aria-hidden="true"></div>
 
-  <!-- Barra de navegación -->
-  <header class="site-header">
-    <div class="nav-container">
-      <a href="#inicio" class="brand">
-        <span class="brand-badge">JG</span>
-        <span>Jimena Gaido</span>
-      </a>
-
-      <div class="nav-right">
-        <ul class="nav-links" id="navLinks">
-          <li><a href="#quien-soy">Quién soy</a></li>
-          <li><a href="#que-aporto">Qué aporto</a></li>
-          <li><a href="#puestos">Puestos</a></li>
-          <li><a href="#experiencia">Experiencia</a></li>
-          <li><a href="#casos">Casos resueltos</a></li>
-          <li><a href="#publicaciones">Publicaciones</a></li>
-          <li><a href="#formacion">Formación</a></li>
-          <li><a href="#hobbies">Hobbies</a></li>
-        </ul>
-
-        <a href="#contacto" class="nav-cta">Contacto</a>
-        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks">
-          Menú
-        </button>
-      </div>
+<header class="site-header">
+  <div class="nav">
+    <a href="#inicio" class="brand"><span class="brand-badge">JG</span><span>Jimena Gaido</span></a>
+    <div class="nav-right">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#quien-soy">Quién soy</a></li>
+        <li><a href="#que-aporto">Qué aporto</a></li>
+        <li><a href="#puestos">Puestos</a></li>
+        <li><a href="#experiencia">Experiencia</a></li>
+        <li><a href="#casos">Casos resueltos</a></li>
+        <li><a href="#publicaciones">Publicaciones</a></li>
+        <li><a href="#formacion">Formación</a></li>
+        <li><a href="#hobbies">Hobbies</a></li>
+      </ul>
+      <a href="#contacto" class="nav-cta">Contacto</a>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks">Menú</button>
     </div>
-  </header>
+  </div>
+</header>
 
-  <main id="inicio">
-    <!-- Cabecera principal -->
-    <section class="hero">
-      <div class="container">
-        <div class="hero-card">
-          <span class="hero-tag">Valencia, España · Equivalencia oficial a Máster (MICIU)</span>
-          <h1>Jimena Gaido</h1>
-          <p class="hero-subtitle">Biotecnóloga | Analista de Laboratorio QC / I+D | Microbiología y Biología Molecular</p>
-          <p class="hero-desc">
-            Soy biotecnóloga con más de 5 años de experiencia en laboratorios de microbiología y biología molecular. Establecida en Valencia, busco aportar mi experiencia experimental, criterio analítico y formación en normativas de calidad (GMP, GLP, ISO/IEC 17025) en equipos de Control de Calidad o I+D dentro de las industrias cosmética o farmacéutica.
-          </p>
-          <div class="hero-actions">
-            <a href="#contacto" class="btn btn-primary">Contactar</a>
-            <a href="https://www.linkedin.com/in/jimenagaido" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn</a>
-            <button type="button" class="btn btn-secondary copy-email-btn" data-email="jimenagaido@gmail.com">
-              Copiar email
-            </button>
-          </div>
+<main id="inicio">
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="reveal">
+        <h1>Jimena Gaido</h1>
+        <p class="hero-sub">Biotecnóloga | Analista de Laboratorio QC / I+D | Microbiología y Biología Molecular</p>
+        <p class="hero-desc">Soy biotecnóloga con más de 5 años de experiencia en laboratorios de microbiología y biología molecular. Establecida en Valencia, busco aportar mi experiencia experimental, criterio analítico y formación en normativas de calidad (GMP, GLP, ISO/IEC 17025) en equipos de Control de Calidad o I+D dentro de las industrias cosmética o farmacéutica.</p>
+        <div class="actions">
+          <a href="#contacto" class="btn btn-primary">Contactar</a>
+          <a href="https://www.linkedin.com/in/jimenagaido" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn</a>
+          <button type="button" class="btn btn-secondary copy-email-btn" data-email="jimenagaido@gmail.com">Copiar email</button>
         </div>
       </div>
-    </section>
-
-    <!-- 1. Quién soy -->
-    <section id="quien-soy">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-eyebrow">Perfil</span>
-          <h2 class="section-title">Quién soy</h2>
+      <aside class="facts reveal" aria-label="Datos clave">
+        <div class="facts-head">
+          <img class="seal" alt="Jimena Gaido" width="64" height="64" src="data:image/jpeg;base64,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" />
+          <p>Biotecnóloga<br />Valencia, España</p>
         </div>
-        <div class="card about-card">
-          <p>
-            Soy licenciada en Biotecnología y mi trayectoria siempre estuvo ligada al trabajo en el laboratorio: entender qué ocurre en una muestra, ajustar protocolos y sostener la trazabilidad de cada ensayo. Durante más de 5 años investigué microorganismos y biología molecular, una etapa en la que puse a punto métodos analíticos, diagnostiqué y corregí fallos técnicos y ordené flujos de trabajo para obtener datos reproducibles.
-          </p>
-          <p>
-            Actualmente atravieso una etapa de transición profesional tras haberme establecido en Valencia, donde busco dar el paso hacia la industria. Mi objetivo es incorporarme a equipos de Control de Calidad o I+D del sector cosmético o farmacéutico, aportando criterio analítico para resolver problemas en el laboratorio y formación en normativas de calidad en entornos productivos reales.
-          </p>
-        </div>
-      </div>
-    </section>
+        <div class="fact"><span>Experiencia</span><b>+5 años en laboratorio</b></div>
+        <div class="fact"><span>Titulación</span><b>Equivalencia Máster (MICIU)</b></div>
+        <div class="fact"><span>Calidad</span><b>GMP · GLP · ISO 17025</b></div>
+        <div class="fact"><span>Ciudadanía</span><b>Italiana (UE)</b></div>
+        <div class="fact"><span>Disponibilidad</span><b>Inmediata · vehículo propio</b></div>
+      </aside>
+    </div>
+  </section>
 
-    <!-- 2. Qué aporto -->
-    <section id="que-aporto">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-eyebrow">Competencias técnicas</span>
-          <h2 class="section-title">Qué aporto</h2>
-        </div>
-        <div class="grid-2">
-          <div class="card card-mint">
-            <h3>Microbiología aplicada</h3>
-            <p>
-              Manejo práctico de técnicas de cultivo y control microbiológico: siembra en placa, recuentos (UFC y NMP de microorganismos aerobios, hongos y coliformes), filtración por membrana, tinción de Gram, caracterización bioquímica, preparación de stocks glicerinados y gestión del cepario (bacteriano y fúngico) en condiciones de esterilidad.
-            </p>
-          </div>
-          <div class="card card-lavender">
-            <h3>Biología molecular y análisis fisicoquímico</h3>
-            <p>
-              Extracción y purificación de ADN y ARN, control de concentración e integridad (NanoDrop y electroforesis en gel), diseño de cebadores, PCR convencional y RT-qPCR, junto con mediciones rutinarias de pH, conductividad eléctrica y espectrofotometría UV-Vis.
-            </p>
-          </div>
-          <div class="card card-blue">
-            <h3>Calidad, documentación e integridad de datos</h3>
-            <p>
-              Formación específica en GMP, GLP, ALCOA++ e ISO/IEC 17025:2017. Hábito de trabajo bajo procedimientos normalizados de trabajo (PNT), registro riguroso de datos primarios, trazabilidad de muestras y reactivos, y gestión de desvíos.
-            </p>
-          </div>
-          <div class="card card-peach">
-            <h3>Análisis de datos y herramientas digitales</h3>
-            <p>
-              Procesamiento estadístico y visualización de resultados experimentales con R/RStudio, Excel avanzado y GraphPad Prism, garantizando rigor metodológico y claridad en la presentación de informes técnicos.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 3. Puestos de interés -->
-    <section id="puestos">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-eyebrow">Objetivo profesional</span>
-          <h2 class="section-title">Puestos de interés en Valencia</h2>
-          <p class="section-lead">
-            Busco posiciones técnicas de laboratorio en las industrias cosmética, farmacéutica, biotecnológica o alimentaria en Valencia y alrededores.
-          </p>
-        </div>
-        <div class="grid-2">
-          <div class="card">
-            <h3>Analista de Control de Calidad (QC)</h3>
-            <p>Control microbiológico y fisicoquímico de materias primas, aguas de proceso, graneles y producto terminado según especificaciones.</p>
-          </div>
-          <div class="card">
-            <h3>Técnico / Analista de Microbiología</h3>
-            <p>Recuentos microbiológicos, control ambiental, validación de limpieza, mantenimiento de cepas y ensayos de eficacia conservante.</p>
-          </div>
-          <div class="card">
-            <h3>Técnico / Especialista de I+D</h3>
-            <p>Desarrollo y puesta a punto de métodos analíticos, ensayos de estabilidad y soporte experimental en formulación o bioinsumos.</p>
-          </div>
-          <div class="card">
-            <h3>Técnico de Garantía de Calidad (QA)</h3>
-            <p>Gestión documental, redacción y revisión de PNT, seguimiento de desvíos, acciones correctivas y control de integridad de datos.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4. Experiencia -->
-    <section id="experiencia">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-eyebrow">Trayectoria</span>
-          <h2 class="section-title">Experiencia en laboratorio</h2>
-        </div>
-        <div class="exp-stack">
-          <div class="card">
-            <div class="exp-top">
-              <h3>Analista de Laboratorio e Investigadora en Formación (Beca Doctoral)</h3>
-              <span class="badge-period">4 años y 9 meses</span>
-            </div>
-            <p class="exp-org">CONICET · Universidad Nacional del Litoral (UNL)</p>
-            <ul class="clean-list">
-              <li>Ejecución integral de ensayos de microbiología y biología molecular vegetal en proyectos de investigación aplicada.</li>
-              <li>Puesta a punto y estandarización de protocolos analíticos (extracción de ADN y ARN, PCR, RT-qPCR, ensayos de antagonismo microbiano y screening).</li>
-              <li>Gestión, conservación en glicerol y trazabilidad completa del cepario bacteriano y fúngico, preparación de medios y control de esterilidad.</li>
-              <li>Análisis estadístico de datos en R y redacción de informes técnicos y manuscritos científicos.</li>
-            </ul>
-          </div>
-
-          <div class="card">
-            <div class="exp-top">
-              <h3>Técnica de Laboratorio y Apoyo en Proyectos de Bioinsumos</h3>
-              <span class="badge-period">2 años y 4 meses</span>
-            </div>
-            <p class="exp-org">Facultad de Ciencias Agrarias · Universidad Nacional del Litoral (UNL)</p>
-            <ul class="clean-list">
-              <li>Control fisicoquímico rutinario (pH, conductividad eléctrica y espectrofotometría UV-Vis) y microbiológico (filtración por membrana y recuentos en placa) en aguas, soluciones nutritivas y formulaciones.</li>
-              <li>Participación en evaluaciones de bioinsumos bajo protocolos definidos para terceros y socios externos.</li>
-              <li>Mantenimiento preventivo de rutina, limpieza y verificación operativa de equipos de laboratorio (cabinas de flujo laminar, autoclaves, termocicladores y espectrofotómetros).</li>
-            </ul>
-          </div>
-
-          <div class="card">
-            <div class="exp-top">
-              <h3>Prácticas de Laboratorio en Microbiología y Biotecnología</h3>
-              <span class="badge-period">1 año y 1 mes</span>
-            </div>
-            <p class="exp-org">Facultad de Bioquímica y Ciencias Biológicas · Universidad Nacional del Litoral (UNL)</p>
-            <ul class="clean-list">
-              <li>Preparación de medios de cultivo y reactivos, esterilización en autoclave y trabajo en condiciones asépticas.</li>
-              <li>Siembra, aislamiento y caracterización morfológica y bioquímica de cepas microbianas.</li>
-              <li>Obtención de metabolitos bacterianos mediante discos de filtración por membrana y soporte en ensayos de rutina.</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 5. Casos resueltos -->
-    <section id="casos">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-eyebrow">Experiencia aplicada</span>
-          <h2 class="section-title">Mi trabajo en la práctica: casos que resolví en el laboratorio</h2>
-          <p class="section-lead">
-            Situaciones reales abordadas en el día a día experimental, filtrables por área técnica.
-          </p>
-        </div>
-
-        <div class="filter-bar" role="group" aria-label="Filtrar casos por categoría">
-          <button type="button" class="filter-btn active" data-filter="all">Todos (8)</button>
-          <button type="button" class="filter-btn" data-filter="calidad">Calidad y Aguas</button>
-          <button type="button" class="filter-btn" data-filter="micro">Microbiología</button>
-          <button type="button" class="filter-btn" data-filter="mol">Biología Molecular</button>
-        </div>
-
-        <div class="grid-2" id="casesGrid">
-          <article class="card case-card" data-category="calidad">
-            <div>
-              <h3>Control de calidad del agua</h3>
-              <p>
-                Al detectar que las plantas de los ensayos no crecían de manera uniforme debido a variaciones en la calidad del agua, implementé un control estricto de su conductividad eléctrica para asegurar condiciones constantes y obtener resultados confiables y reproducibles.
-              </p>
-            </div>
-            <span class="case-tag">Calidad y Aguas</span>
-          </article>
-
-          <article class="card case-card" data-category="calidad">
-            <div>
-              <h3>Reorganización y trazabilidad del cepario</h3>
-              <p>
-                El cepario no contaba con un registro digital ni con un sistema de codificación: para encontrar una cepa había que leer el nombre anotado en la tapa de cada tubo, lo que resultaba lento, provocaba que los rótulos se borraran y obligaba a mantener el congelador abierto demasiado tiempo. Implementé un inventario en Excel asignando un código único a cada cepa con su ubicación exacta por caja y gradilla, junto con un rotulado claro y resistente. Esto agilizó la búsqueda de muestras, redujo el tiempo de apertura del congelador para cuidar la cadena de frío y aseguró la trazabilidad e integridad del registro de toda la colección.
-              </p>
-            </div>
-            <span class="case-tag">Calidad y Trazabilidad</span>
-          </article>
-
-          <article class="card case-card" data-category="micro">
-            <div>
-              <h3>Control de contaminaciones fúngicas</h3>
-              <p>
-                Ante la aparición de contaminaciones por hongos en los cultivos, abordé el problema como un desvío en las condiciones de esterilidad: revisé las rutinas diarias del laboratorio para detectar posibles focos y reforcé los protocolos de limpieza y desinfección de superficies, equipos y áreas de trabajo. Estas medidas correctivas permitieron frenar las contaminaciones y sostener la esterilidad en los ensayos de rutina.
-              </p>
-            </div>
-            <span class="case-tag micro">Microbiología</span>
-          </article>
-
-          <article class="card case-card" data-category="micro">
-            <div>
-              <h3>Puesta a punto de ensayos de actividad antibacteriana</h3>
-              <p>
-                Desarrollé y estandaricé una técnica para evaluar la capacidad antagónica de cepas de <em>Bacillus</em> en estudio frente a bacterias fitopatógenas del género <em>Xanthomonas</em>. Ajusté las condiciones de crecimiento, preparación de inóculos y lectura de resultados hasta obtener un protocolo reproducible para el screening de nuevas cepas.
-              </p>
-            </div>
-            <span class="case-tag micro">Microbiología</span>
-          </article>
-
-          <article class="card case-card" data-category="micro">
-            <div>
-              <h3>Puesta a punto de un método de screening para degradación de plásticos</h3>
-              <p>
-                Para identificar microorganismos capaces de degradar polipropileno biorientado a partir de muestras complejas de lixiviados ambientales, fue necesario definir un criterio claro de selección. Puse a punto un método de screening en laboratorio que permitió aislar y evaluar cepas con potencial biodegradativo de forma ordenada y reproducible.
-              </p>
-            </div>
-            <span class="case-tag micro">Microbiología</span>
-          </article>
-
-          <article class="card case-card" data-category="mol">
-            <div>
-              <h3>Diagnóstico y resolución de fallos en PCR</h3>
-              <p>
-                Frente a reacciones de PCR que no amplificaban o daban resultados inconsistentes, apliqué un análisis sistemático evaluando reactivo por reactivo y variable por variable (integridad y concentración del ADN molde, cebadores, temperatura de hibridación y estado de los componentes de reacción). De este modo logré identificar la causa del problema y restablecer la reproducibilidad de los ensayos.
-              </p>
-            </div>
-            <span class="case-tag mol">Biología Molecular</span>
-          </article>
-
-          <article class="card case-card" data-category="mol">
-            <div>
-              <h3>Organización de alto volumen de muestras en biología molecular</h3>
-              <p>
-                Ante el procesamiento semanal de alrededor de 40 muestras para extracción y purificación de ADN y ARN, el riesgo principal era perder trazabilidad o arrastrar muestras de baja calidad a los ensayos posteriores. Estandaricé una rutina de trabajo con controles sistemáticos de concentración e integridad (NanoDrop y electroforesis) y registro ordenado en Excel, logrando sostener los ensayos de PCR y RT-qPCR sin errores de identificación ni repeticiones innecesarias.
-              </p>
-            </div>
-            <span class="case-tag mol">Biología Molecular</span>
-          </article>
-
-          <article class="card case-card" data-category="calidad">
-            <div>
-              <h3>Incorporación y capacitación de personal en prácticas</h3>
-              <p>
-                La entrada de estudiantes sin experiencia previa en el laboratorio podía comprometer la esterilidad de los cultivos o el seguimiento de los protocolos. Asumí su formación práctica en técnicas asépticas, preparación de medios, biología molecular y uso correcto de equipos, logrando que ganaran autonomía rápido y trabajaran bajo los estándares del laboratorio.
-              </p>
-            </div>
-            <span class="case-tag">Calidad y Formación</span>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 6. Publicaciones -->
-    <section id="publicaciones">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-eyebrow">Producción científica</span>
-          <h2 class="section-title">Publicaciones y manuscritos</h2>
-        </div>
-        <div class="grid-3">
-          <div class="card">
-            <span class="pub-year">Publicado · 2025</span>
-            <h3>Artículo en revista internacional (Q1)</h3>
-            <p>
-              Coautora en artículo científico revisado por pares centrado en microbiología aplicada y caracterización de cepas bacterianas de interés biotecnológico.
-            </p>
-          </div>
-          <div class="card">
-            <span class="pub-year">Enviado · Primera autora</span>
-            <h3>Biocontrol y bioinsumos bacterianos</h3>
-            <p>
-              Manuscrito enviado sobre aislamiento, selección y evaluación funcional de cepas de <em>Bacillus</em> con potencial de biocontrol frente a fitopatógenos.
-            </p>
-          </div>
-          <div class="card">
-            <span class="pub-year">Enviado · Coautora</span>
-            <h3>Regulación molecular de la floración (<em>BdPAP2</em>)</h3>
-            <p>
-              Manuscrito enviado a <em>Journal of Experimental Botany</em> sobre la modulación de la floración mediada por <em>BdPAP2</em> en <em>Brachypodium distachyon</em>.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 7. Formación -->
-    <section id="formacion">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-eyebrow">Educación y certificaciones</span>
-          <h2 class="section-title">Formación académica y calidad</h2>
-        </div>
-        <div class="grid-2">
-          <div class="card">
-            <h3>Formación universitaria</h3>
-            <ul class="clean-list">
-              <li>
-                <strong>Licenciatura en Biotecnología</strong> (Universidad Nacional del Litoral). Título con <strong>equivalencia oficial al nivel de Máster en España</strong> (Ministerio de Ciencia, Innovación y Universidades).
-              </li>
-              <li>
-                <strong>Estudios de Doctorado en Ciencias Agrarias</strong> (UNL, beca doctoral CONICET). Formación experimental avanzada en biología molecular y microbiología (tesis no defendida).
-              </li>
-            </ul>
-          </div>
-
-          <div class="card">
-            <h3>Certificaciones en calidad, idiomas y software</h3>
-            <ul class="clean-list">
-              <li><strong>Normativa de Calidad:</strong> Formación certificada en GMP (Normas de Correcta Fabricación), GLP (Buenas Prácticas de Laboratorio), ALCOA++ e ISO/IEC 17025:2017.</li>
-              <li><strong>Idiomas:</strong> Español (nativo), Italiano (nivel C1) e Inglés (nivel B2).</li>
-              <li><strong>Carnet de conducir:</strong> Permiso B y vehículo propio.</li>
-            </ul>
-            <div class="pill-group">
-              <span class="skill-pill">R / RStudio</span>
-              <span class="skill-pill">Excel avanzado</span>
-              <span class="skill-pill">GraphPad Prism</span>
-              <span class="skill-pill">Primer3</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 8. Hobbies -->
-    <section id="hobbies">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-eyebrow">Intereses personales</span>
-          <h2 class="section-title">Más allá del laboratorio</h2>
-        </div>
-        <div class="grid-3">
-          <div class="card card-lavender">
-            <h3>Cosmética y formulación</h3>
-            <p>Interés técnico por los ingredientes activos, la química cosmética y el cuidado de la barrera cutánea.</p>
-          </div>
-          <div class="card card-peach">
-            <h3>Maquillaje</h3>
-            <p>Formación y práctica en maquillaje, combinando precisión técnica, teoría del color y atención al detalle.</p>
-          </div>
-          <div class="card card-mint">
-            <h3>Cocina y repostería</h3>
-            <p>Disfruto elaborando recetas caseras desde cero, cuidando proporciones, tiempos y texturas.</p>
-          </div>
-          <div class="card card-blue">
-            <h3>Patinaje en línea</h3>
-            <p>Deporte habitual al aire libre para mantener constancia, equilibrio y desconectar de la rutina.</p>
-          </div>
-          <div class="card">
-            <h3>Lectura</h3>
-            <p>Ficción contemporánea e historias que invitan a reflexionar sobre decisiones vitales y nuevas etapas.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 9. Contacto -->
-    <section id="contacto">
-      <div class="container">
-        <div class="contact-card">
-          <h2>Contacto</h2>
-          <p>
-            Si buscas incorporar a alguien con experiencia real en el laboratorio, criterio analítico y formación en calidad para tu equipo en Valencia, puedes escribirme directamente por correo o conectar conmigo en LinkedIn.
-          </p>
-          <div class="contact-actions">
-            <a href="mailto:jimenagaido@gmail.com" class="btn btn-primary">Enviar correo</a>
-            <button type="button" class="btn btn-secondary copy-email-btn" data-email="jimenagaido@gmail.com">
-              Copiar correo
-            </button>
-            <a href="https://www.linkedin.com/in/jimenagaido" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-              Ver perfil en LinkedIn
-            </a>
-          </div>
-          <div class="contact-meta">
-            Valencia, España · Disponibilidad inmediata y vehículo propio
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
+  <section id="quien-soy">
     <div class="container">
-      Jimena Gaido · Biotecnóloga · Valencia, España
+      <div class="section-header"><h2 class="section-title">Quién soy</h2></div>
+      <div class="card about">
+        <p>Soy licenciada en Biotecnología y mi trayectoria siempre estuvo ligada al trabajo en el laboratorio: entender qué ocurre en una muestra, ajustar protocolos y sostener la trazabilidad de cada ensayo. Durante más de 5 años trabajé en laboratorios de microbiología y biología molecular, una etapa en la que puse a punto métodos analíticos, diagnostiqué y corregí fallos técnicos y ordené flujos de trabajo para obtener datos reproducibles.</p>
+        <p>Actualmente atravieso una etapa de transición profesional tras haberme establecido en Valencia, donde busco dar el paso hacia la industria. Mi objetivo es incorporarme a equipos de Control de Calidad o I+D del sector cosmético o farmacéutico, aportando criterio analítico para resolver problemas en el laboratorio y formación en normativas de calidad en entornos productivos reales.</p>
+      </div>
     </div>
-  </footer>
+  </section>
 
-  <script>
-    // Menú desplegable en pantallas medianas y móviles
-    const menuToggle = document.getElementById("menuToggle");
-    const navLinks = document.getElementById("navLinks");
+  <section id="que-aporto">
+    <div class="container">
+      <div class="section-header"><h2 class="section-title">Qué aporto</h2></div>
+      <div class="grid-2">
+        <div class="card tint">
+          <h3>Microbiología aplicada</h3>
+          <ul class="clean-list">
+            <li>Siembra en placa y recuentos (UFC y NMP de microorganismos aerobios, hongos y coliformes)</li>
+            <li>Filtración por membrana</li>
+            <li>Tinción de Gram y caracterización bioquímica</li>
+            <li>Preparación de stocks glicerinados</li>
+            <li>Gestión del cepario (bacteriano y fúngico) en condiciones de esterilidad</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Biología molecular y análisis fisicoquímico</h3>
+          <ul class="clean-list">
+            <li>Extracción y purificación de ADN y ARN</li>
+            <li>Control de concentración e integridad (NanoDrop y electroforesis en gel)</li>
+            <li>Diseño de cebadores</li>
+            <li>PCR convencional y RT-qPCR</li>
+            <li>Mediciones rutinarias de pH, conductividad eléctrica y espectrofotometría UV-Vis</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Calidad, documentación e integridad de datos</h3>
+          <ul class="clean-list">
+            <li>Formación específica en GMP, GLP, ALCOA++ e ISO/IEC 17025:2017</li>
+            <li>Hábito de trabajo bajo procedimientos normalizados de trabajo (PNT)</li>
+            <li>Registro riguroso de datos primarios</li>
+            <li>Trazabilidad de muestras y reactivos</li>
+            <li>Gestión de desvíos</li>
+          </ul>
+        </div>
+        <div class="card tint">
+          <h3>Análisis de datos y herramientas digitales</h3>
+          <ul class="clean-list">
+            <li>Procesamiento estadístico y visualización de resultados experimentales con R/RStudio, Excel avanzado y GraphPad Prism</li>
+            <li>Rigor metodológico y claridad en la presentación de informes técnicos</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    if (menuToggle && navLinks) {
-      menuToggle.addEventListener("click", () => {
-        const isOpen = navLinks.classList.toggle("open");
-        menuToggle.setAttribute("aria-expanded", String(isOpen));
-      });
+  <section id="puestos">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Puestos de interés</h2>
+        <p class="section-lead">Busco posiciones técnicas de laboratorio en las industrias cosmética o farmacéutica.</p>
+      </div>
+      <div class="rows">
+        <div class="row"><span class="n">01</span><h3>Analista de Control de Calidad (QC)</h3><p>Control microbiológico y fisicoquímico de materias primas, aguas de proceso, graneles y producto terminado según especificaciones.</p></div>
+        <div class="row"><span class="n">02</span><h3>Técnico / Analista de Microbiología</h3><p>Recuentos microbiológicos, control ambiental, validación de limpieza, mantenimiento de cepas y ensayos de eficacia conservante.</p></div>
+        <div class="row"><span class="n">03</span><h3>Técnico / Especialista de I+D</h3><p>Desarrollo y puesta a punto de métodos analíticos, ensayos de estabilidad y soporte experimental en formulación o bioinsumos.</p></div>
+        <div class="row"><span class="n">04</span><h3>Técnico de Garantía de Calidad (QA)</h3><p>Gestión documental, redacción y revisión de PNT, seguimiento de desvíos, acciones correctivas y control de integridad de datos.</p></div>
+      </div>
+    </div>
+  </section>
 
-      navLinks.querySelectorAll("a").forEach((link) => {
-        link.addEventListener("click", () => {
-          navLinks.classList.remove("open");
-          menuToggle.setAttribute("aria-expanded", "false");
-        });
-      });
+  <section id="experiencia">
+    <div class="container">
+      <div class="section-header"><h2 class="section-title">Experiencia en laboratorio</h2></div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-top"><h3>Analista de Laboratorio e Investigadora en Formación (Beca Doctoral)</h3><span class="period">4 años y 9 meses</span></div>
+          <p class="org">CONICET · Universidad Nacional del Litoral (UNL)</p>
+          <ul class="clean-list">
+            <li>Ejecución integral de ensayos de microbiología y biología molecular vegetal en proyectos de investigación aplicada.</li>
+            <li>Puesta a punto y estandarización de protocolos analíticos (extracción de ADN y ARN, PCR, RT-qPCR, ensayos de antagonismo microbiano y screening).</li>
+            <li>Gestión, conservación en glicerol y trazabilidad completa del cepario bacteriano y fúngico, preparación de medios y control de esterilidad.</li>
+            <li>Análisis estadístico de datos en R y redacción de informes técnicos y manuscritos científicos.</li>
+          </ul>
+        </div>
+        <div class="tl-item">
+          <div class="tl-top"><h3>Técnica de Laboratorio y Apoyo en Proyectos de Bioinsumos</h3><span class="period">2 años y 4 meses</span></div>
+          <p class="org">Facultad de Ciencias Agrarias · Universidad Nacional del Litoral (UNL)</p>
+          <ul class="clean-list">
+            <li>Control fisicoquímico rutinario (pH, conductividad eléctrica y espectrofotometría UV-Vis) y microbiológico (filtración por membrana y recuentos en placa) en aguas, soluciones nutritivas y formulaciones.</li>
+            <li>Participación en evaluaciones de bioinsumos bajo protocolos definidos para terceros y socios externos.</li>
+            <li>Mantenimiento preventivo de rutina, limpieza y verificación operativa de equipos de laboratorio (cabinas de flujo laminar, autoclaves, termocicladores y espectrofotómetros).</li>
+          </ul>
+        </div>
+        <div class="tl-item">
+          <div class="tl-top"><h3>Prácticas de Laboratorio en Microbiología y Biotecnología</h3><span class="period">1 año y 1 mes</span></div>
+          <p class="org">Facultad de Bioquímica y Ciencias Biológicas · Universidad Nacional del Litoral (UNL)</p>
+          <ul class="clean-list">
+            <li>Preparación de medios de cultivo y reactivos, esterilización en autoclave y trabajo en condiciones asépticas.</li>
+            <li>Siembra, aislamiento y caracterización morfológica y bioquímica de cepas microbianas.</li>
+            <li>Obtención de metabolitos bacterianos mediante discos de filtración por membrana y soporte en ensayos de rutina.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="casos">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Mi trabajo en la práctica: casos que resolví en el laboratorio</h2>
+        <p class="section-lead">Situaciones reales abordadas en el día a día experimental, filtrables por área técnica.</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="Filtrar casos por categoría">
+        <button type="button" class="filter-btn active" data-filter="all">Todos (8)</button>
+        <button type="button" class="filter-btn" data-filter="calidad">Calidad y Aguas</button>
+        <button type="button" class="filter-btn" data-filter="micro">Microbiología</button>
+        <button type="button" class="filter-btn" data-filter="mol">Biología Molecular</button>
+      </div>
+      <div class="grid-2" id="casesGrid">
+        <article class="card case-card" data-category="calidad">
+          <div>
+            <h3>Control de calidad del agua</h3>
+            <dl class="steps">
+              <dt>Problema</dt><dd>Las plantas de los ensayos no crecían de manera uniforme.</dd>
+              <dt>Análisis</dt><dd>Detecté que se debía a variaciones en la calidad del agua.</dd>
+              <dt>Resolución</dt><dd>Implementé un control estricto de su conductividad eléctrica para asegurar condiciones constantes y obtener resultados confiables y reproducibles.</dd>
+            </dl>
+          </div>
+          <span class="case-tag">Calidad y Aguas</span>
+        </article>
+        <article class="card case-card" data-category="calidad">
+          <div>
+            <h3>Reorganización y trazabilidad del cepario</h3>
+            <dl class="steps">
+              <dt>Problema</dt><dd>El cepario no contaba con un registro digital ni con un sistema de codificación.</dd>
+              <dt>Análisis</dt><dd>Para encontrar una cepa había que leer el nombre anotado en la tapa de cada tubo, lo que resultaba lento, provocaba que los rótulos se borraran y obligaba a mantener el congelador abierto demasiado tiempo.</dd>
+              <dt>Resolución</dt><dd>Implementé un inventario en Excel asignando un código único a cada cepa con su ubicación exacta por caja y gradilla, junto con un rotulado claro y resistente. Esto agilizó la búsqueda de muestras, redujo el tiempo de apertura del congelador para cuidar la cadena de frío y aseguró la trazabilidad e integridad del registro de toda la colección.</dd>
+            </dl>
+          </div>
+          <span class="case-tag">Calidad y Trazabilidad</span>
+        </article>
+        <article class="card case-card" data-category="micro">
+          <div>
+            <h3>Control de contaminaciones fúngicas</h3>
+            <dl class="steps">
+              <dt>Problema</dt><dd>Aparecieron contaminaciones por hongos en los cultivos.</dd>
+              <dt>Análisis</dt><dd>Abordé el problema como un desvío en las condiciones de esterilidad y revisé las rutinas diarias del laboratorio para detectar posibles focos.</dd>
+              <dt>Resolución</dt><dd>Reforcé los protocolos de limpieza y desinfección de superficies, equipos y áreas de trabajo. Estas medidas correctivas permitieron frenar las contaminaciones y sostener la esterilidad en los ensayos de rutina.</dd>
+            </dl>
+          </div>
+          <span class="case-tag">Microbiología</span>
+        </article>
+        <article class="card case-card" data-category="micro">
+          <div>
+            <h3>Puesta a punto de ensayos de actividad antibacteriana</h3>
+            <dl class="steps">
+              <dt>Problema</dt><dd>Había que evaluar la capacidad antagónica de cepas de <em>Bacillus</em> en estudio frente a bacterias fitopatógenas del género <em>Xanthomonas</em>.</dd>
+              <dt>Análisis</dt><dd>Ajusté las condiciones de crecimiento, preparación de inóculos y lectura de resultados.</dd>
+              <dt>Resolución</dt><dd>Desarrollé y estandaricé una técnica hasta obtener un protocolo reproducible para el screening de nuevas cepas.</dd>
+            </dl>
+          </div>
+          <span class="case-tag">Microbiología</span>
+        </article>
+        <article class="card case-card" data-category="micro">
+          <div>
+            <h3>Puesta a punto de un método de screening para degradación de plásticos</h3>
+            <dl class="steps">
+              <dt>Problema</dt><dd>Había que identificar microorganismos capaces de degradar polipropileno biorientado a partir de muestras complejas de lixiviados ambientales.</dd>
+              <dt>Análisis</dt><dd>Fue necesario definir un criterio claro de selección.</dd>
+              <dt>Resolución</dt><dd>Puse a punto un método de screening en laboratorio que permitió aislar y evaluar cepas con potencial biodegradativo de forma ordenada y reproducible.</dd>
+            </dl>
+          </div>
+          <span class="case-tag">Microbiología</span>
+        </article>
+        <article class="card case-card" data-category="mol">
+          <div>
+            <h3>Diagnóstico y resolución de fallos en PCR</h3>
+            <dl class="steps">
+              <dt>Problema</dt><dd>Había reacciones de PCR que no amplificaban o daban resultados inconsistentes.</dd>
+              <dt>Análisis</dt><dd>Apliqué un análisis sistemático evaluando reactivo por reactivo y variable por variable (integridad y concentración del ADN molde, cebadores, temperatura de hibridación y estado de los componentes de reacción).</dd>
+              <dt>Resolución</dt><dd>Logré identificar la causa del problema y restablecer la reproducibilidad de los ensayos.</dd>
+            </dl>
+          </div>
+          <span class="case-tag">Biología Molecular</span>
+        </article>
+        <article class="card case-card" data-category="mol">
+          <div>
+            <h3>Organización de alto volumen de muestras en biología molecular</h3>
+            <dl class="steps">
+              <dt>Problema</dt><dd>Se procesaban semanalmente alrededor de 40 muestras para extracción y purificación de ADN y ARN.</dd>
+              <dt>Análisis</dt><dd>El riesgo principal era perder trazabilidad o arrastrar muestras de baja calidad a los ensayos posteriores.</dd>
+              <dt>Resolución</dt><dd>Estandaricé una rutina de trabajo con controles sistemáticos de concentración e integridad (NanoDrop y electroforesis) y registro ordenado en Excel, logrando sostener los ensayos de PCR y RT-qPCR sin errores de identificación ni repeticiones innecesarias.</dd>
+            </dl>
+          </div>
+          <span class="case-tag">Biología Molecular</span>
+        </article>
+        <article class="card case-card" data-category="calidad">
+          <div>
+            <h3>Incorporación y capacitación de personal en prácticas</h3>
+            <dl class="steps">
+              <dt>Problema</dt><dd>Ingresaron estudiantes sin experiencia previa en el laboratorio.</dd>
+              <dt>Análisis</dt><dd>Esto podía comprometer la esterilidad de los cultivos o el seguimiento de los protocolos.</dd>
+              <dt>Resolución</dt><dd>Asumí su formación práctica en técnicas asépticas, preparación de medios, biología molecular y uso correcto de equipos, logrando que ganaran autonomía rápido y trabajaran bajo los estándares del laboratorio.</dd>
+            </dl>
+          </div>
+          <span class="case-tag">Calidad y Formación</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="publicaciones">
+    <div class="container">
+      <div class="section-header"><h2 class="section-title">Publicaciones y manuscritos</h2>
+        <p class="section-lead" style="max-width:80ch">El trabajo en laboratorio me enseñó que los resultados sólidos siempre nacen del esfuerzo compartido. A lo largo de mi trayectoria participé en proyectos colaborativos junto a equipos multidisciplinares, aportando en el diseño experimental, la ejecución de ensayos, el análisis de datos y la revisión crítica de cada trabajo.</p></div>
+      <div class="grid-2">
+        <div class="card">
+          <span class="pub-year">Publicación científica (2025)</span>
+          <h3>Genomically-selected antifungal Bacillaceae strains improve wheat yield and baking quality</h3>
+          <p>Coautora | Applied Microbiology and Biotechnology (2025) | DOI: <a href="https://doi.org/10.1007/s00253-025-13544-9" target="_blank" rel="noopener noreferrer">10.1007/s00253-025-13544-9</a></p>
+        </div>
+        <div class="card">
+          <span class="pub-year">Manuscritos enviados recientemente</span>
+          <ul class="clean-list">
+            <li>Vernalization-independent modulate flowering by BdPAP2 under lighting and temperature cues in <em>Brachypodium distachyon</em></li>
+            <li>The expression of soybean transcription factor GmHDZ32 in <em>Arabidopsis thaliana</em> increases drought tolerance and biomass production</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="formacion">
+    <div class="container">
+      <div class="section-header"><h2 class="section-title">Formación académica y calidad</h2></div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Formación universitaria</h3>
+          <ul class="clean-list">
+            <li><strong>Licenciatura en Biotecnología</strong> (Universidad Nacional del Litoral).<br />Título con <strong>equivalencia oficial al nivel de Máster en España</strong> (Ministerio de Ciencia, Innovación y Universidades).</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Certificaciones y formación complementaria</h3>
+          <ul class="clean-list">
+            <li>Aseguramiento de Calidad GMP / BPM y Calidad en la Industria Farmacéutica (GMP, GLP y GHP)</li>
+            <li>Integridad de datos bajo criterios ALCOA++ (cumplimiento GxP)</li>
+            <li>Norma ISO/IEC 17025:2017 (competencia de laboratorios de ensayo y calibración)</li>
+            <li>Análisis de datos en Excel avanzado y gestión de proyectos</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="idiomas">
+    <div class="container">
+      <div class="section-header"><h2 class="section-title">Idiomas</h2></div>
+      <div class="grid-3">
+        <div class="card"><h3>Español</h3><p>Nativo</p></div>
+        <div class="card"><h3>Italiano</h3><p>Nivel C1</p></div>
+        <div class="card"><h3>Inglés</h3><p>Nivel B2</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="hobbies">
+    <div class="container">
+      <div class="section-header"><h2 class="section-title">Más allá del laboratorio</h2>
+        <p class="section-lead">Cuando cierro el laboratorio, esto es lo que me gusta hacer:</p></div>
+      <div class="rows">
+        <div class="row"><span class="n">01</span><h3>Cosmética y formulación</h3></div>
+        <div class="row"><span class="n">02</span><h3>Maquillaje</h3></div>
+        <div class="row"><span class="n">03</span><h3>Cocina y repostería</h3></div>
+        <div class="row"><span class="n">04</span><h3>Lectura</h3></div>
+        <div class="row"><span class="n">05</span><h3>Patinaje</h3></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <div class="container">
+      <div class="contact-card">
+        <h2>Contacto</h2>
+        <p>Si buscas incorporar a alguien con experiencia real en el laboratorio, criterio analítico y formación en calidad para tu equipo en Valencia, puedes escribirme directamente por correo o conectar conmigo en LinkedIn.</p>
+        <div class="actions">
+          <a href="mailto:jimenagaido@gmail.com" class="btn btn-primary">Enviar correo</a>
+          <button type="button" class="btn btn-secondary copy-email-btn" data-email="jimenagaido@gmail.com">Copiar correo</button>
+          <a href="https://www.linkedin.com/in/jimenagaido" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Ver perfil en LinkedIn</a>
+        </div>
+        <div class="contact-meta">Valencia, España · Disponibilidad inmediata y vehículo propio</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>Jimena Gaido · Biotecnóloga · Valencia, España</footer>
+
+<script>
+// Menú móvil
+const menuToggle=document.getElementById("menuToggle"),navLinks=document.getElementById("navLinks");
+menuToggle.addEventListener("click",()=>{menuToggle.setAttribute("aria-expanded",String(navLinks.classList.toggle("open")))});
+navLinks.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{navLinks.classList.remove("open");menuToggle.setAttribute("aria-expanded","false")}));
+
+// Barra de progreso de lectura
+const bar=document.getElementById("progress");
+function updateBar(){const h=document.documentElement.scrollHeight-innerHeight;bar.style.width=(h>0?scrollY/h*100:0)+"%"}
+addEventListener("scroll",updateBar,{passive:true});updateBar();
+
+// Copiar correo
+document.querySelectorAll(".copy-email-btn").forEach(btn=>{
+  btn.addEventListener("click",async()=>{
+    const email=btn.dataset.email,orig=btn.textContent.trim();
+    try{await navigator.clipboard.writeText(email)}catch(e){
+      const t=document.createElement("input");t.value=email;document.body.appendChild(t);t.select();document.execCommand("copy");t.remove();
     }
+    btn.textContent="¡Correo copiado!";
+    setTimeout(()=>{btn.textContent=orig},2200);
+  });
+});
 
-    // Copiar correo al portapapeles
-    document.querySelectorAll(".copy-email-btn").forEach((btn) => {
-      btn.addEventListener("click", async () => {
-        const email = btn.getAttribute("data-email");
-        const originalText = btn.textContent.trim();
-        try {
-          await navigator.clipboard.writeText(email);
-          btn.textContent = "¡Correo copiado!";
-        } catch (err) {
-          const tempInput = document.createElement("input");
-          tempInput.value = email;
-          document.body.appendChild(tempInput);
-          tempInput.select();
-          document.execCommand("copy");
-          document.body.removeChild(tempInput);
-          btn.textContent = "¡Correo copiado!";
-        }
-        setTimeout(() => {
-          btn.textContent = originalText;
-        }, 2200);
-      });
-    });
-
-    // Filtro de casos resueltos
-    const filterButtons = document.querySelectorAll(".filter-btn");
-    const caseCards = document.querySelectorAll(".case-card");
-
-    filterButtons.forEach((button) => {
-      button.addEventListener("click", () => {
-        const filter = button.getAttribute("data-filter");
-
-        filterButtons.forEach((b) => b.classList.remove("active"));
-        button.classList.add("active");
-
-        caseCards.forEach((card) => {
-          const category = card.getAttribute("data-category");
-          if (filter === "all" || category === filter) {
-            card.classList.remove("hidden");
-          } else {
-            card.classList.add("hidden");
-          }
-        });
-      });
-    });
-  </script>
+// Filtro de casos
+const fbs=document.querySelectorAll(".filter-btn"),cards=document.querySelectorAll(".case-card");
+fbs.forEach(b=>b.addEventListener("click",()=>{
+  const f=b.dataset.filter;
+  fbs.forEach(x=>x.classList.remove("active"));b.classList.add("active");
+  cards.forEach(c=>{
+    const show=f==="all"||c.dataset.category===f;
+    c.classList.toggle("hidden",!show);
+    if(show){c.classList.remove("fade");void c.offsetWidth;c.classList.add("fade")}
+  });
+}));
+</script>
 </body>
 </html>
